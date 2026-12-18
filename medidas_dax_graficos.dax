@@ -1,0 +1,146 @@
+// ============================================================================
+// MEDIDAS DAX PARA LOS GRÁFICOS — complemento de medidas_dax.dax
+// Copia solo los bloques que necesites. No redefine medidas del archivo anterior.
+// Las medidas [Score Total], [Puesto], [Precio Regular], [Rating Estación],
+// [Productos Disponibles], [Score Precio/Rating/Cobertura], [Score Promedio],
+// [Estaciones con Producto], [Cobertura Producto %], etc. ya existen.
+// ============================================================================
+
+
+// --- 1. KPIs del dashboard ------------------------------------------------
+
+KPI Score Promedio =
+AVERAGEX ( VALUES ( Estaciones[id_eess] ), [Score Total] )
+
+KPI Mejor Score =
+MAXX ( ALL ( Estaciones ), [Score Total] )
+
+KPI Estaciones con Cobertura Completa =
+CALCULATE (
+    DISTINCTCOUNT ( Estaciones[id_eess] ),
+    FILTER ( Estaciones, [Productos Disponibles] = 5 )
+)
+
+
+// --- 2. Top N dinámico (slicer para el gráfico de barras) ----------------
+// Crea primero esta tabla desconectada, luego pon 'TopN Selección'[N] en
+// un slicer y filtra el visual por [Está en TopN] = 1.
+// --------------------------------------------------------------------------
+
+TopN Selección =
+DATATABLE (
+    "N", INTEGER,
+    {
+        { 5 },
+        { 10 },
+        { 25 },
+        { 50 }
+    }
+)
+
+TopN Valor =
+SELECTEDVALUE ( 'TopN Selección'[N], 10 )
+
+Está en TopN =
+IF ( [Puesto] <= [TopN Valor], 1, 0 )
+
+Score en TopN =
+IF ( [Puesto] <= [TopN Valor], [Score Total] )
+
+
+// --- 3. Selector dinámico para tamaño/color del mapa de burbujas ----------
+// Crea la tabla desconectada, pon 'Selector Medida'[Medida] en un slicer y
+// usa [Valor Dinámico] como tamaño o color del visual.
+// --------------------------------------------------------------------------
+
+Selector Medida =
+DATATABLE (
+    "Medida", STRING,
+    {
+        { "Score" },
+        { "Cobertura" },
+        { "Rating" },
+        { "Precio" }
+    }
+)
+
+Valor Dinámico =
+VAR _m = SELECTEDVALUE ( 'Selector Medida'[Medida], "Score" )
+RETURN
+    SWITCH (
+        _m,
+        "Score", [Score Total],
+        "Cobertura", [Productos Disponibles],
+        "Rating", [Rating Estación],
+        "Precio", [Precio Regular],
+        BLANK ()
+    )
+
+
+// --- 4. Barra apilada 100%: composición del score ------------------------
+// Usar en el eje de valores del gráfico apilado para el Top 10.
+// --------------------------------------------------------------------------
+
+% Componente Precio =
+DIVIDE ( 0.40 * [Score Precio], [Score Total] )
+
+% Componente Rating =
+DIVIDE ( 0.35 * [Score Rating], [Score Total] )
+
+% Componente Cobertura =
+DIVIDE ( 0.25 * [Score Cobertura], [Score Total] )
+
+
+// --- 5. Gráfico por producto ---------------------------------------------
+
+Estaciones sin Producto =
+[Estaciones Total] - [Estaciones con Producto]
+
+Precio Producto por Estación =
+AVERAGEX ( VALUES ( Estaciones[id_eess] ), [Precio Producto] )
+
+
+// --- 6. Mapa de forma / barras por departamento, zona y emblema ----------
+
+Ranking Departamento =
+RANKX ( ALL ( Estaciones[departamento] ), [Score Promedio],, DESC, DENSE )
+
+Ranking Zona =
+RANKX ( ALL ( Estaciones[zona] ), [Score Promedio],, DESC, DENSE )
+
+Participación Departamento % =
+DIVIDE (
+    [Estaciones Total],
+    CALCULATE ( [Estaciones Total], ALL ( Estaciones[departamento] ) )
+)
+
+Participación Zona % =
+DIVIDE (
+    [Estaciones Total],
+    CALCULATE ( [Estaciones Total], ALL ( Estaciones[zona] ) )
+)
+
+Participación Emblema % =
+DIVIDE (
+    [Estaciones Total],
+    CALCULATE ( [Estaciones Total], ALL ( Estaciones[emblema] ) )
+)
+
+
+// --- 7. Scatter precio vs rating -----------------------------------------
+
+Ratio Precio Rating =
+DIVIDE ( [Precio Producto], [Rating Estación] )
+
+
+// --- 8. Avisos para el dashboard -----------------------------------------
+
+Aviso Datos Dummy =
+"Precios y disponibilidad simulados · Score relativo a 208 estaciones Shell"
+
+Etiqueta Rating =
+IF (
+    [Estaciones con Rating Estimado] > 0,
+    "Rating con " & [Estaciones con Rating Estimado] & " estaciones imputadas",
+    "Rating completo"
+)

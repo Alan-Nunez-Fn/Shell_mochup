@@ -1,0 +1,209 @@
+﻿puesto,id_eess,nombre,ciudad,departamento,zona,emblema,estado,productos_disponibles,precio_regular_pyg,precio_promedio_pyg,rating,rating_estimado,score_precio,score_rating,score_cobertura,score_total
+1,EESS-0155,Shell,Presidente Franco,Alto Paraná,Este,Shell,activa,5,7050,8272,4.4,no,100.0,88.0,100.0,95.8
+2,EESS-0068,EESS Shell San Roque González de Santa Cruz,San Roque González de Santa Cruz,Paraguarí,Norte,Shell,activa,5,7060,8264,4.5,no,96.67,90.0,100.0,95.17
+3,EESS-0087,Shell,Ñemby,Central,Metropolitana,Shell,activa,5,7050,8204,4.3,no,100.0,86.0,100.0,95.1
+4,EESS-0061,Shell,Alto Verá,Itapúa,Sur,Shell,activa,4,7050,7970,5.0,no,100.0,100.0,80.0,95.0
+5,EESS-0139,Shell,Minga Guazú,Alto Paraná,Este,Shell,activa,5,7070,8182,4.6,no,93.33,92.0,100.0,94.53
+6,EESS-0152,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,5,7060,8200,4.3,no,96.67,86.0,100.0,93.77
+7,EESS-0028,Estación Shell Aviadores,Asunción,Asunción,Metropolitana,Shell,activa,5,7060,8232,4.23,si,96.67,84.64,100.0,93.29
+8,EESS-0086,Shell,Asunción,Asunción,Metropolitana,Shell,activa,5,7060,8174,4.2,no,96.67,84.0,100.0,93.07
+9,EESS-0150,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,5,7050,8234,4.0,no,100.0,80.0,100.0,93.0
+10,EESS-0151,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,5,7070,8218,4.23,si,93.33,84.64,100.0,91.96
+11,EESS-0094,Shell,Asunción,Asunción,Metropolitana,Shell,activa,5,7080,8266,4.4,no,90.0,88.0,100.0,91.8
+12,EESS-0066,Shell,Quiindy,Paraguarí,Norte,Shell,activa,5,7090,8186,4.5,no,86.67,90.0,100.0,91.17
+13,EESS-0009,Shell,Ñemby,Central,Metropolitana,Shell,activa,5,7080,8220,4.3,no,90.0,86.0,100.0,91.1
+14,EESS-0011,Shell,Eusebio Ayala,Cordillera,Norte,Shell,activa,5,7080,8268,4.3,no,90.0,86.0,100.0,91.1
+15,EESS-0100,Shell,Asunción,Asunción,Metropolitana,Shell,activa,5,7080,8238,4.3,no,90.0,86.0,100.0,91.1
+16,EESS-0107,Shell,Mariano Roque Alonso,Central,Metropolitana,Shell,activa,5,7080,8250,4.3,no,90.0,86.0,100.0,91.1
+17,EESS-0183,Shell,Curuguaty,Canindeyú,Este,Shell,activa,5,7120,8248,5.0,no,76.67,100.0,100.0,90.67
+18,EESS-0077,Shell,Asunción,Asunción,Metropolitana,Shell,activa,5,7080,8178,4.2,no,90.0,84.0,100.0,90.4
+19,EESS-0049,Shell San Lorenzo group SA,Coronel Bogado,Itapúa,Sur,Shell,activa,4,7050,7952,4.3,no,100.0,86.0,80.0,90.1
+20,EESS-0075,Shell,Julian Augusto Saldívar,Central,Metropolitana,Shell,activa,5,7090,8278,4.3,no,86.67,86.0,100.0,89.77
+21,EESS-0202,Shell,Mariscal José Félix Estigarribia,Boquerón,Chaco,Shell,activa,5,7080,8252,4.1,no,90.0,82.0,100.0,89.7
+22,EESS-0131,SHELL SAN VALENTIN II,Caaguazú,Caaguazú,Este,Shell,activa,4,7080,7980,4.8,no,90.0,96.0,80.0,89.6
+23,EESS-0089,Shell,Itauguá,Central,Metropolitana,Shell,activa,4,7050,7942,4.2,no,100.0,84.0,80.0,89.4
+24,EESS-0124,Shell,Coronel Oviedo,Caaguazú,Este,Shell,activa,4,7050,7942,4.2,no,100.0,84.0,80.0,89.4
+25,EESS-0174,Shell,Santa Rosa del Aguaray,San Pedro,Norte,Shell,activa,5,7130,8262,5.0,no,73.33,100.0,100.0,89.33
+26,EESS-0197,Shell,Horqueta,Concepción,Norte,Shell,activa,5,7090,8198,4.23,si,86.67,84.64,100.0,89.29
+27,EESS-0069,Shell Mbocayaty,Mbocayaty,Guairá,Norte,Shell,activa,5,7100,8246,4.4,no,83.33,88.0,100.0,89.13
+28,EESS-0121,Shell,Coronel Oviedo,Caaguazú,Este,Shell,activa,5,7100,8248,4.4,no,83.33,88.0,100.0,89.13
+29,EESS-0025,Shell Ita Enramada,Asunción,Asunción,Metropolitana,Shell,activa,5,7090,8210,4.2,no,86.67,84.0,100.0,89.07
+30,EESS-0180,Shell,Yvypyta Kilometro 25,Canindeyú,Este,Shell,activa,5,7120,8258,4.7,no,76.67,94.0,100.0,88.57
+31,EESS-0074,Shell,Santa Rita,Alto Paraná,Este,Shell,activa,5,7110,8248,4.5,no,80.0,90.0,100.0,88.5
+32,EESS-0157,Shell,Presidente Franco,Alto Paraná,Este,Shell,activa,4,7060,7952,4.23,si,96.67,84.64,80.0,88.29
+33,EESS-0035,Shell,Villa Elisa,Central,Metropolitana,Shell,activa,5,7100,8268,4.23,si,83.33,84.64,100.0,87.96
+34,EESS-0062,Shell,Km,Itapúa,Sur,Shell,activa,5,7100,8254,4.23,si,83.33,84.64,100.0,87.96
+35,EESS-0175,Shell,San Estanislao,San Pedro,Norte,Shell,activa,5,7130,8274,4.8,no,73.33,96.0,100.0,87.93
+36,EESS-0002,Estación de Servicios Shell,Hohenau,Itapúa,Sur,Shell,activa,5,7120,8280,4.5,no,76.67,90.0,100.0,87.17
+37,EESS-0185,Shell,Saltos del Guairá,Canindeyú,Este,Shell,activa,5,7150,8230,5.0,no,66.67,100.0,100.0,86.67
+38,EESS-0059,Shell San Lorenzo Group,Tambory,Misiones,Sur,Shell,activa,5,7120,8340,4.4,no,76.67,88.0,100.0,86.47
+39,EESS-0042,Shell,Santa Rosa,Misiones,Sur,Shell,activa,4,7070,7992,4.1,no,93.33,82.0,80.0,86.03
+40,EESS-0070,Shell,Villarrica,Guairá,Norte,Shell,activa,4,7070,7950,4.1,no,93.33,82.0,80.0,86.03
+41,EESS-0188,Shell,La Paloma Del Espíritu Santo,Canindeyú,Este,Shell,activa,5,7110,8282,4.1,no,80.0,82.0,100.0,85.7
+42,EESS-0190,EESS Shell Pozo Colorado - Grupo MAO,Pozo Colorado,Presidente Hayes,Chaco,Shell,activa,5,7110,8172,4.1,no,80.0,82.0,100.0,85.7
+43,EESS-0156,Shell,Presidente Franco,Alto Paraná,Este,Shell,activa,4,7120,7998,5.0,no,76.67,100.0,80.0,85.67
+44,EESS-0198,Shell G&M San Antonio,Horqueta,Concepción,Norte,Shell,activa,4,7120,7990,5.0,no,76.67,100.0,80.0,85.67
+45,EESS-0039,Shell,Pilar,Ñeembucú,Sur,Shell,activa,4,7080,8048,4.2,no,90.0,84.0,80.0,85.4
+46,EESS-0186,Shell,Saltos del Guairá,Canindeyú,Este,Shell,activa,5,7120,8228,4.23,si,76.67,84.64,100.0,85.29
+47,EESS-0138,Shell,Minga Porá,Alto Paraná,Este,Shell,activa,5,7140,8248,4.6,no,70.0,92.0,100.0,85.2
+48,EESS-0147,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,5,7120,8210,4.2,no,76.67,84.0,100.0,85.07
+49,EESS-0101,Shell,Capiatá,Central,Metropolitana,Shell,activa,5,7110,8302,4.0,no,80.0,80.0,100.0,85.0
+50,EESS-0123,Shell,Coronel Oviedo,Caaguazú,Este,Shell,activa,5,7120,8204,4.1,no,76.67,82.0,100.0,84.37
+51,EESS-0013,Shell,Asunción,Central,Metropolitana,Shell,activa,5,7110,8232,3.9,no,80.0,78.0,100.0,84.3
+52,EESS-0026,Shell Río Verde,Santa Rosa del Aguaray,San Pedro,Norte,Shell,activa,5,7130,8268,4.23,si,73.33,84.64,100.0,83.96
+53,EESS-0085,Shell,Fernando de la Mora,Central,Metropolitana,Shell,activa,5,7130,8300,4.2,no,73.33,84.0,100.0,83.73
+54,EESS-0004,Shell,Capitán Miranda,Itapúa,Sur,Shell,activa,4,7110,7990,4.5,no,80.0,90.0,80.0,83.5
+55,EESS-0014,Shell,San Lorenzo,Central,Metropolitana,Shell,activa,5,7140,8216,4.3,no,70.0,86.0,100.0,83.1
+56,EESS-0192,Shell,Concepción,Concepción,Norte,Shell,activa,5,7140,8334,4.3,no,70.0,86.0,100.0,83.1
+57,EESS-0204,Shell G15 S.R.L.,San Lázaro,Concepción,Norte,Shell,activa,5,7100,8214,3.5,no,83.33,70.0,100.0,82.83
+58,EESS-0005,Shell,Hohenau,Itapúa,Sur,Shell,activa,4,7110,8028,4.4,no,80.0,88.0,80.0,82.8
+59,EESS-0134,Shell,Mbaracayu,Alto Paraná,Este,Shell,activa,5,7180,8312,5.0,no,56.67,100.0,100.0,82.67
+60,EESS-0171,Shell,General Isidoro Resquin,San Pedro,Norte,Shell,activa,4,7090,8005,4.0,no,86.67,80.0,80.0,82.67
+61,EESS-0114,Shell,Itá,Central,Metropolitana,Shell,activa,5,7140,8258,4.2,no,70.0,84.0,100.0,82.4
+62,EESS-0006,Shell,Obligado,Itapúa,Sur,Shell,activa,5,7120,8242,3.8,no,76.67,76.0,100.0,82.27
+63,EESS-0033,Shell,Fernando de la Mora,Central,Metropolitana,Shell,activa,5,7080,8220,3.0,no,90.0,60.0,100.0,82.0
+64,EESS-0205,Shell,Pedro Juan Caballero,Amambay,Este,Shell,activa,5,7140,8206,4.1,no,70.0,82.0,100.0,81.7
+65,EESS-0048,Shell,Capitán Miranda,Itapúa,Sur,Shell,activa,5,7150,8216,4.23,si,66.67,84.64,100.0,81.29
+66,EESS-0057,Shell,Encarnación,Itapúa,Sur,Shell,activa,5,7150,8258,4.23,si,66.67,84.64,100.0,81.29
+67,EESS-0177,Shell,Choré,San Pedro,Norte,Shell,activa,5,7150,8236,4.23,si,66.67,84.64,100.0,81.29
+68,EESS-0137,Shell,Doctor Juan Eulogio Estigarribia,Caaguazú,Este,Shell,activa,5,7200,8242,5.0,no,50.0,100.0,100.0,80.0
+69,EESS-0027,Surtidor,Paraguarí,Paraguarí,Norte,Shell,activa,5,7160,8206,4.23,si,63.33,84.64,100.0,79.96
+70,EESS-0054,Shell,Encarnación,Itapúa,Sur,Shell,activa,5,7180,8202,4.6,no,56.67,92.0,100.0,79.87
+71,EESS-0037,Shell,Pilar,Ñeembucú,Sur,Shell,activa,5,7160,8296,4.2,no,63.33,84.0,100.0,79.73
+72,EESS-0050,Shell,Encarnación,Itapúa,Sur,Shell,activa,4,7070,7958,3.2,no,93.33,64.0,80.0,79.73
+73,EESS-0153,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,5,7150,8342,3.9,no,66.67,78.0,100.0,78.97
+74,EESS-0008,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,4,7130,7945,4.23,si,73.33,84.64,80.0,78.96
+75,EESS-0015,Shell,Asunción,Asunción,Metropolitana,Shell,activa,4,7130,7992,4.23,si,73.33,84.64,80.0,78.96
+76,EESS-0130,Shell,Simón Bolívar,Caaguazú,Este,Shell,activa,5,7210,8284,5.0,no,46.67,100.0,100.0,78.67
+77,EESS-0109,Shell Mburucuya,Asunción,Asunción,Metropolitana,Shell,activa,4,7110,7912,3.8,no,80.0,76.0,80.0,78.6
+78,EESS-0117,Shell,Mariano Roque Alonso,Central,Metropolitana,Shell,activa,5,7170,8250,4.2,no,60.0,84.0,100.0,78.4
+79,EESS-0108,Shell,Luque,Central,Metropolitana,Shell,activa,5,7180,8298,4.3,no,56.67,86.0,100.0,77.77
+80,EESS-0079,Shell,Fernando de la Mora,Central,Metropolitana,Shell,activa,4,7140,8000,4.2,no,70.0,84.0,80.0,77.4
+81,EESS-0080,Shell,San Lorenzo,Central,Metropolitana,Shell,activa,4,7140,8008,4.1,no,70.0,82.0,80.0,76.7
+82,EESS-0038,Shell,Pilar,Ñeembucú,Sur,Shell,activa,5,7210,8230,4.7,no,46.67,94.0,100.0,76.57
+83,EESS-0046,Shell,General Delgado,Itapúa,Sur,Shell,activa,4,7140,8015,4.0,no,70.0,80.0,80.0,76.0
+84,EESS-0141,Shell,Itakyry,Alto Paraná,Este,Shell,activa,5,7190,8216,4.23,si,53.33,84.64,100.0,75.96
+85,EESS-0200,Shell Palesa,Yby Yaú,Concepción,Norte,Shell,activa,5,7190,8286,4.2,no,53.33,84.0,100.0,75.73
+86,EESS-0127,Shell,Caaguazú,Caaguazú,Este,Shell,activa,4,7170,7932,4.5,no,60.0,90.0,80.0,75.5
+87,EESS-0003,Shell,Encarnación,Itapúa,Sur,Shell,activa,5,7220,8188,4.7,no,43.33,94.0,100.0,75.23
+88,EESS-0058,Shell,Encarnación,Itapúa,Sur,Shell,activa,5,7220,8224,4.7,no,43.33,94.0,100.0,75.23
+89,EESS-0194,Shell las Palmas,Horqueta,Concepción,Norte,Shell,activa,5,7200,8206,4.3,no,50.0,86.0,100.0,75.1
+90,EESS-0168,Estacion de Servicios Shell ex BR,Hernandarias,Alto Paraná,Este,Shell,activa,4,7160,7948,4.2,no,63.33,84.0,80.0,74.73
+91,EESS-0176,Shell,Santa Rosa del Aguaray,San Pedro,Norte,Shell,activa,5,7240,8298,5.0,no,36.67,100.0,100.0,74.67
+92,EESS-0193,Shell,Belen,Concepción,Norte,Shell,activa,5,7200,8248,4.23,si,50.0,84.64,100.0,74.62
+93,EESS-0110,Shell,Limpio,Central,Metropolitana,Shell,activa,5,7210,8356,4.4,no,46.67,88.0,100.0,74.47
+94,EESS-0016,Shell,Asunción,Asunción,Metropolitana,Shell,activa,4,7160,8000,4.1,no,63.33,82.0,80.0,74.03
+95,EESS-0201,Shell,Capitán Bado,Amambay,Este,Shell,activa,5,7140,8308,3.0,no,70.0,60.0,100.0,74.0
+96,EESS-0132,Shell,Caaguazú,Caaguazú,Este,Shell,activa,5,7210,8318,4.23,si,46.67,84.64,100.0,73.29
+97,EESS-0120,Shell Capiibary,Capiíbary,San Pedro,Norte,Shell,activa,4,7200,8102,4.6,no,50.0,92.0,80.0,72.2
+98,EESS-0118,Shell,Fernando de la Mora,Central,Metropolitana,Shell,activa,4,7180,8040,4.2,no,56.67,84.0,80.0,72.07
+99,EESS-0018,Shell,Arroyos y Esteros,Cordillera,Norte,Shell,activa,5,7220,8244,4.2,no,43.33,84.0,100.0,71.73
+100,EESS-0149,Shell,Hernandarias,Alto Paraná,Este,Shell,activa,4,7190,8035,4.3,no,53.33,86.0,80.0,71.43
+101,EESS-0071,Shell,Villarrica,Guairá,Norte,Shell,activa,4,7170,8005,3.9,no,60.0,78.0,80.0,71.3
+102,EESS-0103,Shell,Asunción,Asunción,Metropolitana,Shell,activa,4,7170,8025,3.9,no,60.0,78.0,80.0,71.3
+103,EESS-0167,Shell km10 Acaray Grupo Mao,Ciudad del Este,Alto Paraná,Este,Shell,activa,5,7230,8266,4.3,no,40.0,86.0,100.0,71.1
+104,EESS-0030,Estación San Rafael - Comercial San Vicente S. A.,Caacupé,Cordillera,Norte,Shell,activa,4,7190,8038,4.23,si,53.33,84.64,80.0,70.96
+105,EESS-0196,Shell Grupo Alianza,Concepción,Concepción,Norte,Shell,activa,4,7200,7965,4.4,no,50.0,88.0,80.0,70.8
+106,EESS-0097,Shell,Asunción,Asunción,Metropolitana,Shell,activa,4,7180,7945,4.0,no,56.67,80.0,80.0,70.67
+107,EESS-0045,SHELL SAN JUAN BAUTISTA ESTACION BAHIA,Colonia Ibañez Rojas,Misiones,Sur,Shell Bahía,activa,4,7220,8090,4.7,no,43.33,94.0,80.0,70.23
+108,EESS-0133,Shell,Minga Guazú,Alto Paraná,Este,Shell,activa,4,7190,8062,4.1,no,53.33,82.0,80.0,70.03
+109,EESS-0179,Shell,Katueté,Canindeyú,Este,Shell,activa,4,7220,7962,4.6,no,43.33,92.0,80.0,69.53
+110,EESS-0024,Shell Grupo Mao,Asunción,Asunción,Metropolitana,Shell,activa,4,7200,8048,4.2,no,50.0,84.0,80.0,69.4
+111,EESS-0010,Shell,Ñemby,Central,Metropolitana,Shell,activa,5,7240,8276,4.23,si,36.67,84.64,100.0,69.29
+112,EESS-0140,Shell,Itakyry,Alto Paraná,Este,Shell,activa,5,7270,8224,4.8,no,26.67,96.0,100.0,69.27
+113,EESS-0055,Shell,San Juan del Paraná,Itapúa,Sur,Shell,activa,4,7180,7978,3.7,no,56.67,74.0,80.0,68.57
+114,EESS-0199,Shell,Azotey,Concepción,Norte,Shell,activa,5,7240,8292,4.1,no,36.67,82.0,100.0,68.37
+115,EESS-0165,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,4,7250,7972,5.0,no,33.33,100.0,80.0,68.33
+116,EESS-0189,Shell,Saltos del Guairá,Canindeyú,Este,Shell,activa,4,7210,8050,4.23,si,46.67,84.64,80.0,68.29
+117,EESS-0173,Shell,Toro Piru,San Pedro,Norte,Shell,activa,5,7290,8298,5.0,no,20.0,100.0,100.0,68.0
+118,EESS-0056,SHELL SANTA MARÍA - RAPIDITO,Encarnación,Itapúa,Sur,Shell,activa,5,7260,8302,4.4,no,30.0,88.0,100.0,67.8
+119,EESS-0105,Shell,Ñemby,Central,Metropolitana,Shell,activa,5,7260,8244,4.4,no,30.0,88.0,100.0,67.8
+120,EESS-0053,Shell,Encarnación,Itapúa,Sur,Shell,activa,4,7230,8038,4.5,no,40.0,90.0,80.0,67.5
+121,EESS-0116,Shell,Asunción,Asunción,Metropolitana,Shell,activa,5,7260,8308,4.3,no,30.0,86.0,100.0,67.1
+122,EESS-0052,Shell,Encarnación,Itapúa,Sur,Shell,activa,4,7220,8030,4.23,si,43.33,84.64,80.0,66.96
+123,EESS-0146,Shell Power,Minga Guazú,Alto Paraná,Este,Shell Power,activa,4,7220,8065,4.23,si,43.33,84.64,80.0,66.96
+124,EESS-0187,Shell,Saltos del Guairá,Canindeyú,Este,Shell,activa,4,7220,8068,4.23,si,43.33,84.64,80.0,66.96
+125,EESS-0115,Shell,Fernando de la Mora,Central,Metropolitana,Shell,activa,5,7220,8248,3.5,no,43.33,70.0,100.0,66.83
+126,EESS-0207,Shell,Pedro Juan Caballero,Amambay,Este,Shell,activa,4,7130,8072,2.5,no,73.33,50.0,80.0,66.83
+127,EESS-0182,Shell,Nueva Esperanza,Canindeyú,Este,Shell,activa,5,7300,8232,5.0,no,16.67,100.0,100.0,66.67
+128,EESS-0208,Shell,Pedro Juan Caballero,Amambay,Este,Shell,activa,5,7300,8278,5.0,no,16.67,100.0,100.0,66.67
+129,EESS-0029,Shell,Bella Vista,Amambay,Este,Shell,activa,5,7260,8278,4.23,si,30.0,84.64,100.0,66.62
+130,EESS-0043,Shell,Ayolas,Misiones,Sur,Shell,activa,5,7260,8290,4.23,si,30.0,84.64,100.0,66.62
+131,EESS-0203,SHELL BAHIA LOMA PLATA,Kleefeld,Boquerón,Chaco,Shell Bahía,activa,5,7260,8204,4.2,no,30.0,84.0,100.0,66.4
+132,EESS-0135,Shell,Doctor Juan León Mallorquín,Alto Paraná,Este,Shell,activa,5,7280,8302,4.5,no,23.33,90.0,100.0,65.83
+133,EESS-0181,Shell,Anahi,Canindeyú,Este,Shell,activa,4,7270,8052,5.0,no,26.67,100.0,80.0,65.67
+134,EESS-0170,Grupo Bahia Shell,Ciudad del Este,Alto Paraná,Este,Shell Bahía,activa,4,7160,8078,2.9,no,63.33,58.0,80.0,65.63
+135,EESS-0126,Shell,Caaguazú,Caaguazú,Este,Shell,activa,4,7230,8028,4.2,no,40.0,84.0,80.0,65.4
+136,EESS-0163,Shell,Hernandarias,Alto Paraná,Este,Shell,activa,4,7230,8075,4.2,no,40.0,84.0,80.0,65.4
+137,EESS-0160,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,5,7270,8294,4.23,si,26.67,84.64,100.0,65.29
+138,EESS-0191,EESS Shell Cororo'i - Grupo MAO,Cororo'i,Presidente Hayes,Chaco,Shell,activa,5,7270,8232,4.23,si,26.67,84.64,100.0,65.29
+139,EESS-0051,Shell,Encarnación,Itapúa,Sur,Shell,activa,4,7210,7968,3.8,no,46.67,76.0,80.0,65.27
+140,EESS-0111,Shell,Asunción,Central,Metropolitana,Shell,activa,5,7280,8274,4.4,no,23.33,88.0,100.0,65.13
+141,EESS-0148,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,5,7260,8306,4.0,no,30.0,80.0,100.0,65.0
+142,EESS-0034,Shell,San Lorenzo,Central,Metropolitana,Shell,activa,5,7280,8338,4.3,no,23.33,86.0,100.0,64.43
+143,EESS-0083,Shell,Itauguá,Central,Metropolitana,Shell,activa,5,7280,8248,4.3,no,23.33,86.0,100.0,64.43
+144,EESS-0099,Shell,Asunción,Asunción,Metropolitana,Shell,activa,5,7280,8314,4.3,no,23.33,86.0,100.0,64.43
+145,EESS-0081,Shell,Asunción,Asunción,Metropolitana,Shell,activa,5,7260,8286,3.9,no,30.0,78.0,100.0,64.3
+146,EESS-0001,Estacion de Servicios - San Blas Piribebuy S.R.L.,Piribebuy,Cordillera,Norte,Shell,activa,4,7250,7950,4.4,no,33.33,88.0,80.0,64.13
+147,EESS-0143,Shell,Minga Guazú,Alto Paraná,Este,Shell,activa,5,7320,8298,5.0,no,10.0,100.0,100.0,64.0
+148,EESS-0076,Shell,Asunción,Asunción,Metropolitana,Shell,activa,5,7290,8294,4.3,no,20.0,86.0,100.0,63.1
+149,EESS-0007,Shell,Pilar,Ñeembucú,Sur,Shell,activa,4,7290,8035,5.0,no,20.0,100.0,80.0,63.0
+150,EESS-0012,Shell,Lambaré,Central,Metropolitana,Shell,activa,4,7250,8088,4.23,si,33.33,84.64,80.0,62.96
+151,EESS-0172,Shell,Colonia Cororo-i,San Pedro,Norte,Shell,activa,4,7250,8035,4.2,no,33.33,84.0,80.0,62.73
+152,EESS-0063,Shell,Cambyreta,Itapúa,Sur,Shell,activa,5,7330,8218,5.0,no,6.67,100.0,100.0,62.67
+153,EESS-0040,Shell,San Juan Bautista,Misiones,Sur,Shell,activa,5,7300,8284,4.4,no,16.67,88.0,100.0,62.47
+154,EESS-0095,Shell,Asunción,Asunción,Metropolitana,Shell,activa,4,7240,8008,3.9,no,36.67,78.0,80.0,61.97
+155,EESS-0122,Shell,San Estanislao,San Pedro,Norte,Shell,activa,4,7240,8012,3.9,no,36.67,78.0,80.0,61.97
+156,EESS-0091,Shell,Fernando de la Mora,Central,Metropolitana,Shell,activa,5,7220,8218,2.8,no,43.33,56.0,100.0,61.93
+157,EESS-0020,Shell,Concepción,Concepción,Norte,Shell,activa,5,7310,8312,4.5,no,13.33,90.0,100.0,61.83
+158,EESS-0102,Shell,San Antonio,Central,Metropolitana,Shell,activa,5,7300,8282,4.3,no,16.67,86.0,100.0,61.77
+159,EESS-0159,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,4,7260,8015,4.2,no,30.0,84.0,80.0,61.4
+160,EESS-0019,Shell,Concepción,Concepción,Norte,Shell,activa,5,7340,8314,5.0,no,3.33,100.0,100.0,61.33
+161,EESS-0064,ESTACION DE SERVICIO SHELL SAN LORENZO GROUP S.A,General Artigas,Itapúa,Sur,Shell,activa,5,7340,8338,5.0,no,3.33,100.0,100.0,61.33
+162,EESS-0021,Shell 2000,Asunción,Asunción,Metropolitana,Shell 2000,activa,5,7300,8274,4.23,si,16.67,84.64,100.0,61.29
+163,EESS-0125,Shell,Caaguazú,Caaguazú,Este,Shell,activa,5,7320,8312,4.6,no,10.0,92.0,100.0,61.2
+164,EESS-0067,Shell,Quiindy,Paraguarí,Norte,Shell,activa,4,7280,7980,4.5,no,23.33,90.0,80.0,60.83
+165,EESS-0084,Shell,Fernando de la Mora,Central,Metropolitana,Shell,activa,4,7270,8038,4.3,no,26.67,86.0,80.0,60.77
+166,EESS-0145,Estación de Servicio Shell - Biosafras S.A.,Itakyry,Alto Paraná,Este,Shell,activa,5,7330,8370,4.7,no,6.67,94.0,100.0,60.57
+167,EESS-0136,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,4,7310,8050,5.0,no,13.33,100.0,80.0,60.33
+168,EESS-0088,Shell,Lambaré,Central,Metropolitana,Shell,activa,4,7280,8052,4.4,no,23.33,88.0,80.0,60.13
+169,EESS-0161,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,5,7350,8322,5.0,no,0.0,100.0,100.0,60.0
+170,EESS-0162,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,5,7350,8270,5.0,no,0.0,100.0,100.0,60.0
+171,EESS-0169,Estación de Servicios Milka Shell willishop,Presidente Franco,Alto Paraná,Este,Shell,activa,5,7320,8328,4.4,no,10.0,88.0,100.0,59.8
+172,EESS-0178,Shell,Choré,San Pedro,Norte,Shell,activa,5,7150,8274,1.0,no,66.67,20.0,100.0,58.67
+173,EESS-0060,Shell,Encarnación,Itapúa,Sur,Shell,activa,5,7320,8290,4.23,si,10.0,84.64,100.0,58.62
+174,EESS-0032,Estación de Servicios Shell,Cuidad del Este,Alto Paraná,Este,Shell,activa,5,7330,8308,4.3,no,6.67,86.0,100.0,57.77
+175,EESS-0128,Shell,Caaguazú,Caaguazú,Este,Shell,activa,4,7330,8080,5.0,no,6.67,100.0,80.0,57.67
+176,EESS-0142,Estación de Servicios SHELL,Ciudad del Este,Alto Paraná,Este,Shell,activa,4,7330,8050,5.0,no,6.67,100.0,80.0,57.67
+177,EESS-0206,Shell,Pedro Juan Caballero,Amambay,Este,Shell,activa,4,7320,8055,4.8,no,10.0,96.0,80.0,57.6
+178,EESS-0184,Shell,Saltos del Guairá,Canindeyú,Este,Shell,activa,4,7210,8018,2.7,no,46.67,54.0,80.0,57.57
+179,EESS-0065,Shell,Bella Vista,Itapúa,Sur,Shell,activa,5,7350,8340,4.6,no,0.0,92.0,100.0,57.2
+180,EESS-0072,Shell,San Juan Nepomuceno,Caazapá,Sur,Shell,activa,4,7230,8002,3.0,no,40.0,60.0,80.0,57.0
+181,EESS-0104,Shell,Areguá,Central,Metropolitana,Shell,activa,4,7290,8012,4.1,no,20.0,82.0,80.0,56.7
+182,EESS-0073,Shell,Villarrica,Guairá,Norte,Shell,activa,5,7260,8298,2.8,no,30.0,56.0,100.0,56.6
+183,EESS-0090,Shell,Asunción,Asunción,Metropolitana,Shell,activa,5,7330,8266,4.1,no,6.67,82.0,100.0,56.37
+184,EESS-0017,Shell,Limpio,Central,Metropolitana,Shell,activa,5,7340,8300,4.23,si,3.33,84.64,100.0,55.96
+185,EESS-0082,Shell,San Lorenzo,Central,Metropolitana,Shell,activa,5,7350,8296,4.4,no,0.0,88.0,100.0,55.8
+186,EESS-0078,Shell,Ñemby,Central,Metropolitana,Shell,activa,5,7340,8282,4.1,no,3.33,82.0,100.0,55.03
+187,EESS-0036,Shell plc,Ycuá Satí,Asunción,Metropolitana,Shell,activa,4,7310,8040,4.23,si,13.33,84.64,80.0,54.96
+188,EESS-0098,Shell,Asunción,Asunción,Metropolitana,Shell,activa,4,7300,8110,4.0,no,16.67,80.0,80.0,54.67
+189,EESS-0195,Shell,Concepción,Concepción,Norte,Shell,activa,5,7350,8282,4.23,si,0.0,84.64,100.0,54.62
+190,EESS-0112,Shell,Luque,Central,Metropolitana,Shell,activa,5,7350,8332,4.2,no,0.0,84.0,100.0,54.4
+191,EESS-0164,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,5,7350,8322,4.2,no,0.0,84.0,100.0,54.4
+192,EESS-0158,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,5,7310,8238,3.4,no,13.33,68.0,100.0,54.13
+193,EESS-0154,Shell,Ciudad del Este,Alto Paraná,Este,Shell,activa,4,7310,8030,4.1,no,13.33,82.0,80.0,54.03
+194,EESS-0129,Shell,San Estanislao,San Pedro,Norte,Shell,activa,5,7290,8302,3.0,no,20.0,60.0,100.0,54.0
+195,EESS-0044,Shell,Colonia Ibañez Rojas,Misiones,Sur,Shell,activa,4,7320,8095,4.23,si,10.0,84.64,80.0,53.62
+196,EESS-0106,Shell,Asunción,Asunción,Metropolitana,Shell,activa,5,7330,8210,3.7,no,6.67,74.0,100.0,53.57
+197,EESS-0092,Shell,Guarambaré,Central,Metropolitana,Shell,activa,4,7330,8082,4.4,no,6.67,88.0,80.0,53.47
+198,EESS-0166,Shell,Hernandarias,Alto Paraná,Este,Shell,activa,4,7320,8105,4.2,no,10.0,84.0,80.0,53.4
+199,EESS-0096,Shell,San Lorenzo,Central,Metropolitana,Shell,activa,4,7320,8088,4.1,no,10.0,82.0,80.0,52.7
+200,EESS-0093,Shell,Asunción,Asunción,Metropolitana,Shell,activa,4,7330,8040,4.1,no,6.67,82.0,80.0,51.37
+201,EESS-0047,Shell,Encarnación,Itapúa,Sur,Shell,activa,5,7330,8244,3.2,no,6.67,64.0,100.0,50.07
+202,EESS-0113,Shell,Ypacaraí,Central,Metropolitana,Shell,activa,4,7320,8048,3.7,no,10.0,74.0,80.0,49.9
+203,EESS-0022,Shell Bahía Boggiani,Asunción,Asunción,Metropolitana,Shell Bahía,activa,4,7350,8080,4.23,si,0.0,84.64,80.0,49.62
+204,EESS-0144,Shell,Minga Guazú,Alto Paraná,Este,Shell,activa,4,7350,8068,4.23,si,0.0,84.64,80.0,49.62
+205,EESS-0041,Shell,Ayolas,Misiones,Sur,Shell,activa,4,7350,8025,4.1,no,0.0,82.0,80.0,48.7
+206,EESS-0023,Shell Express,Capiatá,Central,Metropolitana,Shell Express,activa,1,7250,7250,4.3,no,33.33,86.0,20.0,48.43
+207,EESS-0119,Shell,Caacupé,Cordillera,Norte,Shell,activa,4,7190,8020,1.0,no,53.33,20.0,80.0,48.33
+208,EESS-0031,Shell,Caacupé,Cordillera,Norte,Shell,activa,4,7350,8055,3.5,no,0.0,70.0,80.0,44.5

@@ -1,0 +1,6 @@
+﻿id_producto_estándar,emblema,nombre_comercial,tipo_combustible,es_premium,columna_equivalente,descripción
+Regular,Shell,Nafta 95 / Shell Regular,nafta,no,nafta_95,Nafta de 95 octanos
+Super,Shell,Nafta 98 / Shell Super,nafta,no,nafta_98,Nafta de 98 octanos
+V-Power Nafta,Shell V-Power,Shell V-Power Nafta,nafta,si,nafta_95,Nafta premium aditivada
+Evolux,Shell Evolux,Shell Evolux Diesel,diesel,si,diesel,"Diesel premium propio, sin equivalente directo"
+V-Power Diesel,Shell V-Power,Shell V-Power Diesel,diesel,si,diesel,Diesel premium aditivado

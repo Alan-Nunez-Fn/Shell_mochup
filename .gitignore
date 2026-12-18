@@ -1,0 +1,25 @@
+# Binarios de Power BI
+*.pbix
+!shell dashboard.pbix
+
+# Duplicados con el nombre de tabla antiguo (no se usan)
+medidas_dax_tus_tablas.dax
+medidas_dax_graficos_tus_tablas.dax
+
+# GeoJSON pesado del INE (se descarga aparte)
+DISTRITOS_PY_CNPV2022.geojson
+*.geojson
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Sistema operativo / editor
+Thumbs.db
+.DS_Store
+desktop.ini
+*.swp
+*~

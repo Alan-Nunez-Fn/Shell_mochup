@@ -1,0 +1,1041 @@
+﻿id_eess,codigo,emblema_estacion,ciudad,departamento,zona,id_producto_estándar,emblema_producto,nombre_comercial,disponible,precio_pyg,fecha_precio,moneda,fuente
+EESS-0001,SH-10127236,Shell,Piribebuy,Cordillera,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7250,2026-12-17,PYG,dummy
+EESS-0001,SH-10127236,Shell,Piribebuy,Cordillera,Norte,Super,Shell,Nafta 98 / Shell Super,si,7680,2026-12-17,PYG,dummy
+EESS-0001,SH-10127236,Shell,Piribebuy,Cordillera,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8550,2026-12-17,PYG,dummy
+EESS-0001,SH-10127236,Shell,Piribebuy,Cordillera,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0001,SH-10127236,Shell,Piribebuy,Cordillera,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8320,2026-12-17,PYG,dummy
+EESS-0002,SH-10126895,Shell,Hohenau,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7120,2026-12-17,PYG,dummy
+EESS-0002,SH-10126895,Shell,Hohenau,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7690,2026-12-17,PYG,dummy
+EESS-0002,SH-10126895,Shell,Hohenau,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8780,2026-12-17,PYG,dummy
+EESS-0002,SH-10126895,Shell,Hohenau,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9280,2026-12-17,PYG,dummy
+EESS-0002,SH-10126895,Shell,Hohenau,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8530,2026-12-17,PYG,dummy
+EESS-0003,SH-10126917,Shell,Encarnación,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7220,2026-12-17,PYG,dummy
+EESS-0003,SH-10126917,Shell,Encarnación,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7670,2026-12-17,PYG,dummy
+EESS-0003,SH-10126917,Shell,Encarnación,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8730,2026-12-17,PYG,dummy
+EESS-0003,SH-10126917,Shell,Encarnación,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9050,2026-12-17,PYG,dummy
+EESS-0003,SH-10126917,Shell,Encarnación,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8270,2026-12-17,PYG,dummy
+EESS-0004,SH-10126903,Shell,Capitán Miranda,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7110,2026-12-17,PYG,dummy
+EESS-0004,SH-10126903,Shell,Capitán Miranda,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7720,2026-12-17,PYG,dummy
+EESS-0004,SH-10126903,Shell,Capitán Miranda,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8710,2026-12-17,PYG,dummy
+EESS-0004,SH-10126903,Shell,Capitán Miranda,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0004,SH-10126903,Shell,Capitán Miranda,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8420,2026-12-17,PYG,dummy
+EESS-0005,SH-10127007,Shell,Hohenau,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7110,2026-12-17,PYG,dummy
+EESS-0005,SH-10127007,Shell,Hohenau,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7870,2026-12-17,PYG,dummy
+EESS-0005,SH-10127007,Shell,Hohenau,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8750,2026-12-17,PYG,dummy
+EESS-0005,SH-10127007,Shell,Hohenau,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0005,SH-10127007,Shell,Hohenau,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8380,2026-12-17,PYG,dummy
+EESS-0006,SH-10126967,Shell,Obligado,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7120,2026-12-17,PYG,dummy
+EESS-0006,SH-10126967,Shell,Obligado,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7790,2026-12-17,PYG,dummy
+EESS-0006,SH-10126967,Shell,Obligado,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8730,2026-12-17,PYG,dummy
+EESS-0006,SH-10126967,Shell,Obligado,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9320,2026-12-17,PYG,dummy
+EESS-0006,SH-10126967,Shell,Obligado,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8250,2026-12-17,PYG,dummy
+EESS-0007,SH-10126894,Shell,Pilar,Ñeembucú,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7290,2026-12-17,PYG,dummy
+EESS-0007,SH-10126894,Shell,Pilar,Ñeembucú,Sur,Super,Shell,Nafta 98 / Shell Super,si,7900,2026-12-17,PYG,dummy
+EESS-0007,SH-10126894,Shell,Pilar,Ñeembucú,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8600,2026-12-17,PYG,dummy
+EESS-0007,SH-10126894,Shell,Pilar,Ñeembucú,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0007,SH-10126894,Shell,Pilar,Ñeembucú,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8350,2026-12-17,PYG,dummy
+EESS-0008,OSM-458797057,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7130,2026-12-17,PYG,dummy
+EESS-0008,OSM-458797057,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7690,2026-12-17,PYG,dummy
+EESS-0008,OSM-458797057,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8610,2026-12-17,PYG,dummy
+EESS-0008,OSM-458797057,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0008,OSM-458797057,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8350,2026-12-17,PYG,dummy
+EESS-0009,SH-10126986,Shell,Ñemby,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7080,2026-12-17,PYG,dummy
+EESS-0009,SH-10126986,Shell,Ñemby,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7670,2026-12-17,PYG,dummy
+EESS-0009,SH-10126986,Shell,Ñemby,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8670,2026-12-17,PYG,dummy
+EESS-0009,SH-10126986,Shell,Ñemby,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9320,2026-12-17,PYG,dummy
+EESS-0009,SH-10126986,Shell,Ñemby,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8360,2026-12-17,PYG,dummy
+EESS-0010,OSM-1575808381,Shell,Ñemby,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7240,2026-12-17,PYG,dummy
+EESS-0010,OSM-1575808381,Shell,Ñemby,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7730,2026-12-17,PYG,dummy
+EESS-0010,OSM-1575808381,Shell,Ñemby,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8800,2026-12-17,PYG,dummy
+EESS-0010,OSM-1575808381,Shell,Ñemby,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9190,2026-12-17,PYG,dummy
+EESS-0010,OSM-1575808381,Shell,Ñemby,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8420,2026-12-17,PYG,dummy
+EESS-0011,SH-10127263,Shell,Eusebio Ayala,Cordillera,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7080,2026-12-17,PYG,dummy
+EESS-0011,SH-10127263,Shell,Eusebio Ayala,Cordillera,Norte,Super,Shell,Nafta 98 / Shell Super,si,7940,2026-12-17,PYG,dummy
+EESS-0011,SH-10127263,Shell,Eusebio Ayala,Cordillera,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8670,2026-12-17,PYG,dummy
+EESS-0011,SH-10127263,Shell,Eusebio Ayala,Cordillera,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9140,2026-12-17,PYG,dummy
+EESS-0011,SH-10127263,Shell,Eusebio Ayala,Cordillera,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8510,2026-12-17,PYG,dummy
+EESS-0012,OSM-3753322125,Shell,Lambaré,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7250,2026-12-17,PYG,dummy
+EESS-0012,OSM-3753322125,Shell,Lambaré,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7840,2026-12-17,PYG,dummy
+EESS-0012,OSM-3753322125,Shell,Lambaré,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8830,2026-12-17,PYG,dummy
+EESS-0012,OSM-3753322125,Shell,Lambaré,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0012,OSM-3753322125,Shell,Lambaré,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8430,2026-12-17,PYG,dummy
+EESS-0013,SH-10126961,Shell,Asunción,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7110,2026-12-17,PYG,dummy
+EESS-0013,SH-10126961,Shell,Asunción,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7870,2026-12-17,PYG,dummy
+EESS-0013,SH-10126961,Shell,Asunción,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8570,2026-12-17,PYG,dummy
+EESS-0013,SH-10126961,Shell,Asunción,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9120,2026-12-17,PYG,dummy
+EESS-0013,SH-10126961,Shell,Asunción,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8490,2026-12-17,PYG,dummy
+EESS-0014,SH-10127198,Shell,San Lorenzo,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7140,2026-12-17,PYG,dummy
+EESS-0014,SH-10127198,Shell,San Lorenzo,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7670,2026-12-17,PYG,dummy
+EESS-0014,SH-10127198,Shell,San Lorenzo,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8820,2026-12-17,PYG,dummy
+EESS-0014,SH-10127198,Shell,San Lorenzo,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9080,2026-12-17,PYG,dummy
+EESS-0014,SH-10127198,Shell,San Lorenzo,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8370,2026-12-17,PYG,dummy
+EESS-0015,OSM-465442284,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7130,2026-12-17,PYG,dummy
+EESS-0015,OSM-465442284,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7790,2026-12-17,PYG,dummy
+EESS-0015,OSM-465442284,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8750,2026-12-17,PYG,dummy
+EESS-0015,OSM-465442284,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0015,OSM-465442284,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8300,2026-12-17,PYG,dummy
+EESS-0016,SH-10127297,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7160,2026-12-17,PYG,dummy
+EESS-0016,SH-10127297,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7760,2026-12-17,PYG,dummy
+EESS-0016,SH-10127297,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8610,2026-12-17,PYG,dummy
+EESS-0016,SH-10127297,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0016,SH-10127297,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8470,2026-12-17,PYG,dummy
+EESS-0017,OSM-459449877,Shell,Limpio,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7340,2026-12-17,PYG,dummy
+EESS-0017,OSM-459449877,Shell,Limpio,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7860,2026-12-17,PYG,dummy
+EESS-0017,OSM-459449877,Shell,Limpio,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8750,2026-12-17,PYG,dummy
+EESS-0017,OSM-459449877,Shell,Limpio,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9250,2026-12-17,PYG,dummy
+EESS-0017,OSM-459449877,Shell,Limpio,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8300,2026-12-17,PYG,dummy
+EESS-0018,SH-10127303,Shell,Arroyos y Esteros,Cordillera,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7220,2026-12-17,PYG,dummy
+EESS-0018,SH-10127303,Shell,Arroyos y Esteros,Cordillera,Norte,Super,Shell,Nafta 98 / Shell Super,si,7880,2026-12-17,PYG,dummy
+EESS-0018,SH-10127303,Shell,Arroyos y Esteros,Cordillera,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8620,2026-12-17,PYG,dummy
+EESS-0018,SH-10127303,Shell,Arroyos y Esteros,Cordillera,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9170,2026-12-17,PYG,dummy
+EESS-0018,SH-10127303,Shell,Arroyos y Esteros,Cordillera,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8330,2026-12-17,PYG,dummy
+EESS-0019,SH-10126911,Shell,Concepción,Concepción,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7340,2026-12-17,PYG,dummy
+EESS-0019,SH-10126911,Shell,Concepción,Concepción,Norte,Super,Shell,Nafta 98 / Shell Super,si,7850,2026-12-17,PYG,dummy
+EESS-0019,SH-10126911,Shell,Concepción,Concepción,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8770,2026-12-17,PYG,dummy
+EESS-0019,SH-10126911,Shell,Concepción,Concepción,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9260,2026-12-17,PYG,dummy
+EESS-0019,SH-10126911,Shell,Concepción,Concepción,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8350,2026-12-17,PYG,dummy
+EESS-0020,SH-10127015,Shell,Concepción,Concepción,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7310,2026-12-17,PYG,dummy
+EESS-0020,SH-10127015,Shell,Concepción,Concepción,Norte,Super,Shell,Nafta 98 / Shell Super,si,7890,2026-12-17,PYG,dummy
+EESS-0020,SH-10127015,Shell,Concepción,Concepción,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8790,2026-12-17,PYG,dummy
+EESS-0020,SH-10127015,Shell,Concepción,Concepción,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9310,2026-12-17,PYG,dummy
+EESS-0020,SH-10127015,Shell,Concepción,Concepción,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8260,2026-12-17,PYG,dummy
+EESS-0021,OSM-6791230,Shell 2000,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7300,2026-12-17,PYG,dummy
+EESS-0021,OSM-6791230,Shell 2000,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7750,2026-12-17,PYG,dummy
+EESS-0021,OSM-6791230,Shell 2000,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8670,2026-12-17,PYG,dummy
+EESS-0021,OSM-6791230,Shell 2000,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9110,2026-12-17,PYG,dummy
+EESS-0021,OSM-6791230,Shell 2000,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8540,2026-12-17,PYG,dummy
+EESS-0022,OSM-13664925303,Shell Bahía,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7350,2026-12-17,PYG,dummy
+EESS-0022,OSM-13664925303,Shell Bahía,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7830,2026-12-17,PYG,dummy
+EESS-0022,OSM-13664925303,Shell Bahía,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8830,2026-12-17,PYG,dummy
+EESS-0022,OSM-13664925303,Shell Bahía,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0022,OSM-13664925303,Shell Bahía,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8310,2026-12-17,PYG,dummy
+EESS-0023,SH-10127220,Shell Express,Capiatá,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7250,2026-12-17,PYG,dummy
+EESS-0023,SH-10127220,Shell Express,Capiatá,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,no,,2026-12-17,PYG,dummy
+EESS-0023,SH-10127220,Shell Express,Capiatá,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,no,,2026-12-17,PYG,dummy
+EESS-0023,SH-10127220,Shell Express,Capiatá,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0023,SH-10127220,Shell Express,Capiatá,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,no,,2026-12-17,PYG,dummy
+EESS-0024,GP-oSo77vHIdc,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7200,2026-12-17,PYG,dummy
+EESS-0024,GP-oSo77vHIdc,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7770,2026-12-17,PYG,dummy
+EESS-0024,GP-oSo77vHIdc,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8830,2026-12-17,PYG,dummy
+EESS-0024,GP-oSo77vHIdc,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0024,GP-oSo77vHIdc,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8390,2026-12-17,PYG,dummy
+EESS-0025,SH-10127005,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7090,2026-12-17,PYG,dummy
+EESS-0025,SH-10127005,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7730,2026-12-17,PYG,dummy
+EESS-0025,SH-10127005,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8590,2026-12-17,PYG,dummy
+EESS-0025,SH-10127005,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9220,2026-12-17,PYG,dummy
+EESS-0025,SH-10127005,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8420,2026-12-17,PYG,dummy
+EESS-0026,OSM-13413204601,Shell,Santa Rosa del Aguaray,San Pedro,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7130,2026-12-17,PYG,dummy
+EESS-0026,OSM-13413204601,Shell,Santa Rosa del Aguaray,San Pedro,Norte,Super,Shell,Nafta 98 / Shell Super,si,7880,2026-12-17,PYG,dummy
+EESS-0026,OSM-13413204601,Shell,Santa Rosa del Aguaray,San Pedro,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8730,2026-12-17,PYG,dummy
+EESS-0026,OSM-13413204601,Shell,Santa Rosa del Aguaray,San Pedro,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9230,2026-12-17,PYG,dummy
+EESS-0026,OSM-13413204601,Shell,Santa Rosa del Aguaray,San Pedro,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8370,2026-12-17,PYG,dummy
+EESS-0027,OSM-4337611759,Shell,Paraguarí,Paraguarí,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7160,2026-12-17,PYG,dummy
+EESS-0027,OSM-4337611759,Shell,Paraguarí,Paraguarí,Norte,Super,Shell,Nafta 98 / Shell Super,si,7720,2026-12-17,PYG,dummy
+EESS-0027,OSM-4337611759,Shell,Paraguarí,Paraguarí,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8590,2026-12-17,PYG,dummy
+EESS-0027,OSM-4337611759,Shell,Paraguarí,Paraguarí,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9070,2026-12-17,PYG,dummy
+EESS-0027,OSM-4337611759,Shell,Paraguarí,Paraguarí,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8490,2026-12-17,PYG,dummy
+EESS-0028,OSM-13730527529,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7060,2026-12-17,PYG,dummy
+EESS-0028,OSM-13730527529,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7920,2026-12-17,PYG,dummy
+EESS-0028,OSM-13730527529,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8580,2026-12-17,PYG,dummy
+EESS-0028,OSM-13730527529,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9100,2026-12-17,PYG,dummy
+EESS-0028,OSM-13730527529,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8500,2026-12-17,PYG,dummy
+EESS-0029,SH-10126970,Shell,Bella Vista,Amambay,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7260,2026-12-17,PYG,dummy
+EESS-0029,SH-10126970,Shell,Bella Vista,Amambay,Este,Super,Shell,Nafta 98 / Shell Super,si,7780,2026-12-17,PYG,dummy
+EESS-0029,SH-10126970,Shell,Bella Vista,Amambay,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8740,2026-12-17,PYG,dummy
+EESS-0029,SH-10126970,Shell,Bella Vista,Amambay,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9170,2026-12-17,PYG,dummy
+EESS-0029,SH-10126970,Shell,Bella Vista,Amambay,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8440,2026-12-17,PYG,dummy
+EESS-0030,OSM-786230141,Shell,Caacupé,Cordillera,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7190,2026-12-17,PYG,dummy
+EESS-0030,OSM-786230141,Shell,Caacupé,Cordillera,Norte,Super,Shell,Nafta 98 / Shell Super,si,7810,2026-12-17,PYG,dummy
+EESS-0030,OSM-786230141,Shell,Caacupé,Cordillera,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8630,2026-12-17,PYG,dummy
+EESS-0030,OSM-786230141,Shell,Caacupé,Cordillera,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0030,OSM-786230141,Shell,Caacupé,Cordillera,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8520,2026-12-17,PYG,dummy
+EESS-0031,SH-10127295,Shell,Caacupé,Cordillera,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7350,2026-12-17,PYG,dummy
+EESS-0031,SH-10127295,Shell,Caacupé,Cordillera,Norte,Super,Shell,Nafta 98 / Shell Super,si,7650,2026-12-17,PYG,dummy
+EESS-0031,SH-10127295,Shell,Caacupé,Cordillera,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8760,2026-12-17,PYG,dummy
+EESS-0031,SH-10127295,Shell,Caacupé,Cordillera,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0031,SH-10127295,Shell,Caacupé,Cordillera,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8460,2026-12-17,PYG,dummy
+EESS-0032,SH-10127301,Shell,Cuidad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7330,2026-12-17,PYG,dummy
+EESS-0032,SH-10127301,Shell,Cuidad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7820,2026-12-17,PYG,dummy
+EESS-0032,SH-10127301,Shell,Cuidad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8790,2026-12-17,PYG,dummy
+EESS-0032,SH-10127301,Shell,Cuidad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9250,2026-12-17,PYG,dummy
+EESS-0032,SH-10127301,Shell,Cuidad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8350,2026-12-17,PYG,dummy
+EESS-0033,SH-10130599,Shell,Fernando de la Mora,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7080,2026-12-17,PYG,dummy
+EESS-0033,SH-10130599,Shell,Fernando de la Mora,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7740,2026-12-17,PYG,dummy
+EESS-0033,SH-10130599,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8680,2026-12-17,PYG,dummy
+EESS-0033,SH-10130599,Shell,Fernando de la Mora,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9050,2026-12-17,PYG,dummy
+EESS-0033,SH-10130599,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8550,2026-12-17,PYG,dummy
+EESS-0034,SH-10126980,Shell,San Lorenzo,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7280,2026-12-17,PYG,dummy
+EESS-0034,SH-10126980,Shell,San Lorenzo,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7930,2026-12-17,PYG,dummy
+EESS-0034,SH-10126980,Shell,San Lorenzo,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8780,2026-12-17,PYG,dummy
+EESS-0034,SH-10126980,Shell,San Lorenzo,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9210,2026-12-17,PYG,dummy
+EESS-0034,SH-10126980,Shell,San Lorenzo,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8490,2026-12-17,PYG,dummy
+EESS-0035,OSM-7387776140,Shell,Villa Elisa,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7100,2026-12-17,PYG,dummy
+EESS-0035,OSM-7387776140,Shell,Villa Elisa,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7810,2026-12-17,PYG,dummy
+EESS-0035,OSM-7387776140,Shell,Villa Elisa,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8840,2026-12-17,PYG,dummy
+EESS-0035,OSM-7387776140,Shell,Villa Elisa,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9250,2026-12-17,PYG,dummy
+EESS-0035,OSM-7387776140,Shell,Villa Elisa,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8340,2026-12-17,PYG,dummy
+EESS-0036,OSM-276927526,Shell,Ycuá Satí,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7310,2026-12-17,PYG,dummy
+EESS-0036,OSM-276927526,Shell,Ycuá Satí,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7850,2026-12-17,PYG,dummy
+EESS-0036,OSM-276927526,Shell,Ycuá Satí,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8710,2026-12-17,PYG,dummy
+EESS-0036,OSM-276927526,Shell,Ycuá Satí,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0036,OSM-276927526,Shell,Ycuá Satí,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8290,2026-12-17,PYG,dummy
+EESS-0037,SH-10127238,Shell,Pilar,Ñeembucú,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7160,2026-12-17,PYG,dummy
+EESS-0037,SH-10127238,Shell,Pilar,Ñeembucú,Sur,Super,Shell,Nafta 98 / Shell Super,si,7890,2026-12-17,PYG,dummy
+EESS-0037,SH-10127238,Shell,Pilar,Ñeembucú,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8600,2026-12-17,PYG,dummy
+EESS-0037,SH-10127238,Shell,Pilar,Ñeembucú,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9290,2026-12-17,PYG,dummy
+EESS-0037,SH-10127238,Shell,Pilar,Ñeembucú,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8540,2026-12-17,PYG,dummy
+EESS-0038,SH-10127192,Shell,Pilar,Ñeembucú,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7210,2026-12-17,PYG,dummy
+EESS-0038,SH-10127192,Shell,Pilar,Ñeembucú,Sur,Super,Shell,Nafta 98 / Shell Super,si,7940,2026-12-17,PYG,dummy
+EESS-0038,SH-10127192,Shell,Pilar,Ñeembucú,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8550,2026-12-17,PYG,dummy
+EESS-0038,SH-10127192,Shell,Pilar,Ñeembucú,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9200,2026-12-17,PYG,dummy
+EESS-0038,SH-10127192,Shell,Pilar,Ñeembucú,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8250,2026-12-17,PYG,dummy
+EESS-0039,SH-10130650,Shell,Pilar,Ñeembucú,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7080,2026-12-17,PYG,dummy
+EESS-0039,SH-10130650,Shell,Pilar,Ñeembucú,Sur,Super,Shell,Nafta 98 / Shell Super,si,7940,2026-12-17,PYG,dummy
+EESS-0039,SH-10130650,Shell,Pilar,Ñeembucú,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8660,2026-12-17,PYG,dummy
+EESS-0039,SH-10130650,Shell,Pilar,Ñeembucú,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0039,SH-10130650,Shell,Pilar,Ñeembucú,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8510,2026-12-17,PYG,dummy
+EESS-0040,SH-10127273,Shell,San Juan Bautista,Misiones,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7300,2026-12-17,PYG,dummy
+EESS-0040,SH-10127273,Shell,San Juan Bautista,Misiones,Sur,Super,Shell,Nafta 98 / Shell Super,si,7740,2026-12-17,PYG,dummy
+EESS-0040,SH-10127273,Shell,San Juan Bautista,Misiones,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8620,2026-12-17,PYG,dummy
+EESS-0040,SH-10127273,Shell,San Juan Bautista,Misiones,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9330,2026-12-17,PYG,dummy
+EESS-0040,SH-10127273,Shell,San Juan Bautista,Misiones,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8430,2026-12-17,PYG,dummy
+EESS-0041,SH-10126904,Shell,Ayolas,Misiones,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7350,2026-12-17,PYG,dummy
+EESS-0041,SH-10126904,Shell,Ayolas,Misiones,Sur,Super,Shell,Nafta 98 / Shell Super,si,7670,2026-12-17,PYG,dummy
+EESS-0041,SH-10126904,Shell,Ayolas,Misiones,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8570,2026-12-17,PYG,dummy
+EESS-0041,SH-10126904,Shell,Ayolas,Misiones,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0041,SH-10126904,Shell,Ayolas,Misiones,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8510,2026-12-17,PYG,dummy
+EESS-0042,SH-10127029,Shell,Santa Rosa,Misiones,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7070,2026-12-17,PYG,dummy
+EESS-0042,SH-10127029,Shell,Santa Rosa,Misiones,Sur,Super,Shell,Nafta 98 / Shell Super,si,7890,2026-12-17,PYG,dummy
+EESS-0042,SH-10127029,Shell,Santa Rosa,Misiones,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8720,2026-12-17,PYG,dummy
+EESS-0042,SH-10127029,Shell,Santa Rosa,Misiones,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0042,SH-10127029,Shell,Santa Rosa,Misiones,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8290,2026-12-17,PYG,dummy
+EESS-0043,SH-10126943,Shell,Ayolas,Misiones,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7260,2026-12-17,PYG,dummy
+EESS-0043,SH-10126943,Shell,Ayolas,Misiones,Sur,Super,Shell,Nafta 98 / Shell Super,si,7800,2026-12-17,PYG,dummy
+EESS-0043,SH-10126943,Shell,Ayolas,Misiones,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8850,2026-12-17,PYG,dummy
+EESS-0043,SH-10126943,Shell,Ayolas,Misiones,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9130,2026-12-17,PYG,dummy
+EESS-0043,SH-10126943,Shell,Ayolas,Misiones,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8410,2026-12-17,PYG,dummy
+EESS-0044,SH-10127193,Shell,Colonia Ibañez Rojas,Misiones,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7320,2026-12-17,PYG,dummy
+EESS-0044,SH-10127193,Shell,Colonia Ibañez Rojas,Misiones,Sur,Super,Shell,Nafta 98 / Shell Super,si,7840,2026-12-17,PYG,dummy
+EESS-0044,SH-10127193,Shell,Colonia Ibañez Rojas,Misiones,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8680,2026-12-17,PYG,dummy
+EESS-0044,SH-10127193,Shell,Colonia Ibañez Rojas,Misiones,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0044,SH-10127193,Shell,Colonia Ibañez Rojas,Misiones,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8540,2026-12-17,PYG,dummy
+EESS-0045,GP-I0AO0Zb0_w,Shell Bahía,Colonia Ibañez Rojas,Misiones,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7220,2026-12-17,PYG,dummy
+EESS-0045,GP-I0AO0Zb0_w,Shell Bahía,Colonia Ibañez Rojas,Misiones,Sur,Super,Shell,Nafta 98 / Shell Super,si,7890,2026-12-17,PYG,dummy
+EESS-0045,GP-I0AO0Zb0_w,Shell Bahía,Colonia Ibañez Rojas,Misiones,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8780,2026-12-17,PYG,dummy
+EESS-0045,GP-I0AO0Zb0_w,Shell Bahía,Colonia Ibañez Rojas,Misiones,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0045,GP-I0AO0Zb0_w,Shell Bahía,Colonia Ibañez Rojas,Misiones,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8470,2026-12-17,PYG,dummy
+EESS-0046,SH-10126905,Shell,General Delgado,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7140,2026-12-17,PYG,dummy
+EESS-0046,SH-10126905,Shell,General Delgado,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7770,2026-12-17,PYG,dummy
+EESS-0046,SH-10126905,Shell,General Delgado,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8760,2026-12-17,PYG,dummy
+EESS-0046,SH-10126905,Shell,General Delgado,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0046,SH-10126905,Shell,General Delgado,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8390,2026-12-17,PYG,dummy
+EESS-0047,SH-10130643,Shell,Encarnación,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7330,2026-12-17,PYG,dummy
+EESS-0047,SH-10130643,Shell,Encarnación,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7810,2026-12-17,PYG,dummy
+EESS-0047,SH-10130643,Shell,Encarnación,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8690,2026-12-17,PYG,dummy
+EESS-0047,SH-10130643,Shell,Encarnación,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9120,2026-12-17,PYG,dummy
+EESS-0047,SH-10130643,Shell,Encarnación,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8270,2026-12-17,PYG,dummy
+EESS-0048,SH-10126923,Shell,Capitán Miranda,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7150,2026-12-17,PYG,dummy
+EESS-0048,SH-10126923,Shell,Capitán Miranda,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7650,2026-12-17,PYG,dummy
+EESS-0048,SH-10126923,Shell,Capitán Miranda,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8730,2026-12-17,PYG,dummy
+EESS-0048,SH-10126923,Shell,Capitán Miranda,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9230,2026-12-17,PYG,dummy
+EESS-0048,SH-10126923,Shell,Capitán Miranda,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8320,2026-12-17,PYG,dummy
+EESS-0049,GP-eylViWi2N4,Shell,Coronel Bogado,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7050,2026-12-17,PYG,dummy
+EESS-0049,GP-eylViWi2N4,Shell,Coronel Bogado,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7670,2026-12-17,PYG,dummy
+EESS-0049,GP-eylViWi2N4,Shell,Coronel Bogado,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8770,2026-12-17,PYG,dummy
+EESS-0049,GP-eylViWi2N4,Shell,Coronel Bogado,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0049,GP-eylViWi2N4,Shell,Coronel Bogado,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8320,2026-12-17,PYG,dummy
+EESS-0050,SH-10127251,Shell,Encarnación,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7070,2026-12-17,PYG,dummy
+EESS-0050,SH-10127251,Shell,Encarnación,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7930,2026-12-17,PYG,dummy
+EESS-0050,SH-10127251,Shell,Encarnación,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8560,2026-12-17,PYG,dummy
+EESS-0050,SH-10127251,Shell,Encarnación,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0050,SH-10127251,Shell,Encarnación,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8270,2026-12-17,PYG,dummy
+EESS-0051,SH-10126914,Shell,Encarnación,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7210,2026-12-17,PYG,dummy
+EESS-0051,SH-10126914,Shell,Encarnación,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7720,2026-12-17,PYG,dummy
+EESS-0051,SH-10126914,Shell,Encarnación,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8630,2026-12-17,PYG,dummy
+EESS-0051,SH-10126914,Shell,Encarnación,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0051,SH-10126914,Shell,Encarnación,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8310,2026-12-17,PYG,dummy
+EESS-0052,SH-10127214,Shell,Encarnación,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7220,2026-12-17,PYG,dummy
+EESS-0052,SH-10127214,Shell,Encarnación,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7690,2026-12-17,PYG,dummy
+EESS-0052,SH-10127214,Shell,Encarnación,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8780,2026-12-17,PYG,dummy
+EESS-0052,SH-10127214,Shell,Encarnación,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0052,SH-10127214,Shell,Encarnación,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8430,2026-12-17,PYG,dummy
+EESS-0053,SH-10127231,Shell,Encarnación,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7230,2026-12-17,PYG,dummy
+EESS-0053,SH-10127231,Shell,Encarnación,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7800,2026-12-17,PYG,dummy
+EESS-0053,SH-10127231,Shell,Encarnación,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8620,2026-12-17,PYG,dummy
+EESS-0053,SH-10127231,Shell,Encarnación,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0053,SH-10127231,Shell,Encarnación,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8500,2026-12-17,PYG,dummy
+EESS-0054,SH-10127237,Shell,Encarnación,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7180,2026-12-17,PYG,dummy
+EESS-0054,SH-10127237,Shell,Encarnación,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7710,2026-12-17,PYG,dummy
+EESS-0054,SH-10127237,Shell,Encarnación,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8580,2026-12-17,PYG,dummy
+EESS-0054,SH-10127237,Shell,Encarnación,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9180,2026-12-17,PYG,dummy
+EESS-0054,SH-10127237,Shell,Encarnación,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8360,2026-12-17,PYG,dummy
+EESS-0055,SH-10130601,Shell,San Juan del Paraná,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7180,2026-12-17,PYG,dummy
+EESS-0055,SH-10130601,Shell,San Juan del Paraná,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7780,2026-12-17,PYG,dummy
+EESS-0055,SH-10130601,Shell,San Juan del Paraná,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8690,2026-12-17,PYG,dummy
+EESS-0055,SH-10130601,Shell,San Juan del Paraná,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0055,SH-10130601,Shell,San Juan del Paraná,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8260,2026-12-17,PYG,dummy
+EESS-0056,GP-TLFIpI8jvY,Shell,Encarnación,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7260,2026-12-17,PYG,dummy
+EESS-0056,GP-TLFIpI8jvY,Shell,Encarnación,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7850,2026-12-17,PYG,dummy
+EESS-0056,GP-TLFIpI8jvY,Shell,Encarnación,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8750,2026-12-17,PYG,dummy
+EESS-0056,GP-TLFIpI8jvY,Shell,Encarnación,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9170,2026-12-17,PYG,dummy
+EESS-0056,GP-TLFIpI8jvY,Shell,Encarnación,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8480,2026-12-17,PYG,dummy
+EESS-0057,SH-10130638,Shell,Encarnación,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7150,2026-12-17,PYG,dummy
+EESS-0057,SH-10130638,Shell,Encarnación,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7900,2026-12-17,PYG,dummy
+EESS-0057,SH-10130638,Shell,Encarnación,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8820,2026-12-17,PYG,dummy
+EESS-0057,SH-10130638,Shell,Encarnación,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9110,2026-12-17,PYG,dummy
+EESS-0057,SH-10130638,Shell,Encarnación,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8310,2026-12-17,PYG,dummy
+EESS-0058,SH-10130615,Shell,Encarnación,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7220,2026-12-17,PYG,dummy
+EESS-0058,SH-10130615,Shell,Encarnación,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7790,2026-12-17,PYG,dummy
+EESS-0058,SH-10130615,Shell,Encarnación,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8590,2026-12-17,PYG,dummy
+EESS-0058,SH-10130615,Shell,Encarnación,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9130,2026-12-17,PYG,dummy
+EESS-0058,SH-10130615,Shell,Encarnación,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8390,2026-12-17,PYG,dummy
+EESS-0059,GP-0kXZ4oAVg0,Shell,Tambory,Misiones,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7120,2026-12-17,PYG,dummy
+EESS-0059,GP-0kXZ4oAVg0,Shell,Tambory,Misiones,Sur,Super,Shell,Nafta 98 / Shell Super,si,7920,2026-12-17,PYG,dummy
+EESS-0059,GP-0kXZ4oAVg0,Shell,Tambory,Misiones,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8840,2026-12-17,PYG,dummy
+EESS-0059,GP-0kXZ4oAVg0,Shell,Tambory,Misiones,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9300,2026-12-17,PYG,dummy
+EESS-0059,GP-0kXZ4oAVg0,Shell,Tambory,Misiones,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8520,2026-12-17,PYG,dummy
+EESS-0060,SH-10130632,Shell,Encarnación,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7320,2026-12-17,PYG,dummy
+EESS-0060,SH-10130632,Shell,Encarnación,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7820,2026-12-17,PYG,dummy
+EESS-0060,SH-10130632,Shell,Encarnación,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8580,2026-12-17,PYG,dummy
+EESS-0060,SH-10130632,Shell,Encarnación,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9220,2026-12-17,PYG,dummy
+EESS-0060,SH-10130632,Shell,Encarnación,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8510,2026-12-17,PYG,dummy
+EESS-0061,SH-10130629,Shell,Alto Verá,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7050,2026-12-17,PYG,dummy
+EESS-0061,SH-10130629,Shell,Alto Verá,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7670,2026-12-17,PYG,dummy
+EESS-0061,SH-10130629,Shell,Alto Verá,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8840,2026-12-17,PYG,dummy
+EESS-0061,SH-10130629,Shell,Alto Verá,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0061,SH-10130629,Shell,Alto Verá,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8320,2026-12-17,PYG,dummy
+EESS-0062,SH-10130635,Shell,Km,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7100,2026-12-17,PYG,dummy
+EESS-0062,SH-10130635,Shell,Km,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7780,2026-12-17,PYG,dummy
+EESS-0062,SH-10130635,Shell,Km,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8700,2026-12-17,PYG,dummy
+EESS-0062,SH-10130635,Shell,Km,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9320,2026-12-17,PYG,dummy
+EESS-0062,SH-10130635,Shell,Km,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8370,2026-12-17,PYG,dummy
+EESS-0063,SH-10130641,Shell,Cambyreta,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7330,2026-12-17,PYG,dummy
+EESS-0063,SH-10130641,Shell,Cambyreta,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7660,2026-12-17,PYG,dummy
+EESS-0063,SH-10130641,Shell,Cambyreta,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8600,2026-12-17,PYG,dummy
+EESS-0063,SH-10130641,Shell,Cambyreta,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9170,2026-12-17,PYG,dummy
+EESS-0063,SH-10130641,Shell,Cambyreta,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8330,2026-12-17,PYG,dummy
+EESS-0064,GP-AS7F_cdxjU,Shell,General Artigas,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7340,2026-12-17,PYG,dummy
+EESS-0064,GP-AS7F_cdxjU,Shell,General Artigas,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7900,2026-12-17,PYG,dummy
+EESS-0064,GP-AS7F_cdxjU,Shell,General Artigas,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8800,2026-12-17,PYG,dummy
+EESS-0064,GP-AS7F_cdxjU,Shell,General Artigas,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9180,2026-12-17,PYG,dummy
+EESS-0064,GP-AS7F_cdxjU,Shell,General Artigas,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8470,2026-12-17,PYG,dummy
+EESS-0065,SH-10127207,Shell,Bella Vista,Itapúa,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7350,2026-12-17,PYG,dummy
+EESS-0065,SH-10127207,Shell,Bella Vista,Itapúa,Sur,Super,Shell,Nafta 98 / Shell Super,si,7880,2026-12-17,PYG,dummy
+EESS-0065,SH-10127207,Shell,Bella Vista,Itapúa,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8800,2026-12-17,PYG,dummy
+EESS-0065,SH-10127207,Shell,Bella Vista,Itapúa,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,si,9270,2026-12-17,PYG,dummy
+EESS-0065,SH-10127207,Shell,Bella Vista,Itapúa,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8400,2026-12-17,PYG,dummy
+EESS-0066,SH-10130611,Shell,Quiindy,Paraguarí,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7090,2026-12-17,PYG,dummy
+EESS-0066,SH-10130611,Shell,Quiindy,Paraguarí,Norte,Super,Shell,Nafta 98 / Shell Super,si,7710,2026-12-17,PYG,dummy
+EESS-0066,SH-10130611,Shell,Quiindy,Paraguarí,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8640,2026-12-17,PYG,dummy
+EESS-0066,SH-10130611,Shell,Quiindy,Paraguarí,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9060,2026-12-17,PYG,dummy
+EESS-0066,SH-10130611,Shell,Quiindy,Paraguarí,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8430,2026-12-17,PYG,dummy
+EESS-0067,SH-10127258,Shell,Quiindy,Paraguarí,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7280,2026-12-17,PYG,dummy
+EESS-0067,SH-10127258,Shell,Quiindy,Paraguarí,Norte,Super,Shell,Nafta 98 / Shell Super,si,7820,2026-12-17,PYG,dummy
+EESS-0067,SH-10127258,Shell,Quiindy,Paraguarí,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8560,2026-12-17,PYG,dummy
+EESS-0067,SH-10127258,Shell,Quiindy,Paraguarí,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0067,SH-10127258,Shell,Quiindy,Paraguarí,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8260,2026-12-17,PYG,dummy
+EESS-0068,GP--NVr3GElls,Shell,San Roque González de Santa Cruz,Paraguarí,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7060,2026-12-17,PYG,dummy
+EESS-0068,GP--NVr3GElls,Shell,San Roque González de Santa Cruz,Paraguarí,Norte,Super,Shell,Nafta 98 / Shell Super,si,7830,2026-12-17,PYG,dummy
+EESS-0068,GP--NVr3GElls,Shell,San Roque González de Santa Cruz,Paraguarí,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8700,2026-12-17,PYG,dummy
+EESS-0068,GP--NVr3GElls,Shell,San Roque González de Santa Cruz,Paraguarí,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9320,2026-12-17,PYG,dummy
+EESS-0068,GP--NVr3GElls,Shell,San Roque González de Santa Cruz,Paraguarí,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8410,2026-12-17,PYG,dummy
+EESS-0069,GP-_rAY_Je48k,Shell,Mbocayaty,Guairá,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7100,2026-12-17,PYG,dummy
+EESS-0069,GP-_rAY_Je48k,Shell,Mbocayaty,Guairá,Norte,Super,Shell,Nafta 98 / Shell Super,si,7660,2026-12-17,PYG,dummy
+EESS-0069,GP-_rAY_Je48k,Shell,Mbocayaty,Guairá,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8850,2026-12-17,PYG,dummy
+EESS-0069,GP-_rAY_Je48k,Shell,Mbocayaty,Guairá,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9320,2026-12-17,PYG,dummy
+EESS-0069,GP-_rAY_Je48k,Shell,Mbocayaty,Guairá,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8300,2026-12-17,PYG,dummy
+EESS-0070,SH-10127235,Shell,Villarrica,Guairá,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7070,2026-12-17,PYG,dummy
+EESS-0070,SH-10127235,Shell,Villarrica,Guairá,Norte,Super,Shell,Nafta 98 / Shell Super,si,7840,2026-12-17,PYG,dummy
+EESS-0070,SH-10127235,Shell,Villarrica,Guairá,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8570,2026-12-17,PYG,dummy
+EESS-0070,SH-10127235,Shell,Villarrica,Guairá,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0070,SH-10127235,Shell,Villarrica,Guairá,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8320,2026-12-17,PYG,dummy
+EESS-0071,SH-10127023,Shell,Villarrica,Guairá,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7170,2026-12-17,PYG,dummy
+EESS-0071,SH-10127023,Shell,Villarrica,Guairá,Norte,Super,Shell,Nafta 98 / Shell Super,si,7680,2026-12-17,PYG,dummy
+EESS-0071,SH-10127023,Shell,Villarrica,Guairá,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8850,2026-12-17,PYG,dummy
+EESS-0071,SH-10127023,Shell,Villarrica,Guairá,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0071,SH-10127023,Shell,Villarrica,Guairá,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8320,2026-12-17,PYG,dummy
+EESS-0072,SH-10127169,Shell,San Juan Nepomuceno,Caazapá,Sur,Regular,Shell,Nafta 95 / Shell Regular,si,7230,2026-12-17,PYG,dummy
+EESS-0072,SH-10127169,Shell,San Juan Nepomuceno,Caazapá,Sur,Super,Shell,Nafta 98 / Shell Super,si,7840,2026-12-17,PYG,dummy
+EESS-0072,SH-10127169,Shell,San Juan Nepomuceno,Caazapá,Sur,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8560,2026-12-17,PYG,dummy
+EESS-0072,SH-10127169,Shell,San Juan Nepomuceno,Caazapá,Sur,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0072,SH-10127169,Shell,San Juan Nepomuceno,Caazapá,Sur,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8380,2026-12-17,PYG,dummy
+EESS-0073,SH-10126979,Shell,Villarrica,Guairá,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7260,2026-12-17,PYG,dummy
+EESS-0073,SH-10126979,Shell,Villarrica,Guairá,Norte,Super,Shell,Nafta 98 / Shell Super,si,7830,2026-12-17,PYG,dummy
+EESS-0073,SH-10126979,Shell,Villarrica,Guairá,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8730,2026-12-17,PYG,dummy
+EESS-0073,SH-10126979,Shell,Villarrica,Guairá,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9340,2026-12-17,PYG,dummy
+EESS-0073,SH-10126979,Shell,Villarrica,Guairá,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8330,2026-12-17,PYG,dummy
+EESS-0074,SH-10126969,Shell,Santa Rita,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7110,2026-12-17,PYG,dummy
+EESS-0074,SH-10126969,Shell,Santa Rita,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7860,2026-12-17,PYG,dummy
+EESS-0074,SH-10126969,Shell,Santa Rita,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8770,2026-12-17,PYG,dummy
+EESS-0074,SH-10126969,Shell,Santa Rita,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9130,2026-12-17,PYG,dummy
+EESS-0074,SH-10126969,Shell,Santa Rita,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8370,2026-12-17,PYG,dummy
+EESS-0075,SH-10127190,Shell,Julian Augusto Saldívar,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7090,2026-12-17,PYG,dummy
+EESS-0075,SH-10127190,Shell,Julian Augusto Saldívar,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7860,2026-12-17,PYG,dummy
+EESS-0075,SH-10127190,Shell,Julian Augusto Saldívar,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8750,2026-12-17,PYG,dummy
+EESS-0075,SH-10127190,Shell,Julian Augusto Saldívar,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9150,2026-12-17,PYG,dummy
+EESS-0075,SH-10127190,Shell,Julian Augusto Saldívar,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8540,2026-12-17,PYG,dummy
+EESS-0076,SH-10127175,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7290,2026-12-17,PYG,dummy
+EESS-0076,SH-10127175,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7940,2026-12-17,PYG,dummy
+EESS-0076,SH-10127175,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8570,2026-12-17,PYG,dummy
+EESS-0076,SH-10127175,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9240,2026-12-17,PYG,dummy
+EESS-0076,SH-10127175,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8430,2026-12-17,PYG,dummy
+EESS-0077,SH-10127314,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7080,2026-12-17,PYG,dummy
+EESS-0077,SH-10127314,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7670,2026-12-17,PYG,dummy
+EESS-0077,SH-10127314,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8720,2026-12-17,PYG,dummy
+EESS-0077,SH-10127314,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9130,2026-12-17,PYG,dummy
+EESS-0077,SH-10127314,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8290,2026-12-17,PYG,dummy
+EESS-0078,SH-10127043,Shell,Ñemby,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7340,2026-12-17,PYG,dummy
+EESS-0078,SH-10127043,Shell,Ñemby,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7760,2026-12-17,PYG,dummy
+EESS-0078,SH-10127043,Shell,Ñemby,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8830,2026-12-17,PYG,dummy
+EESS-0078,SH-10127043,Shell,Ñemby,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9120,2026-12-17,PYG,dummy
+EESS-0078,SH-10127043,Shell,Ñemby,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8360,2026-12-17,PYG,dummy
+EESS-0079,SH-10127349,Shell,Fernando de la Mora,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7140,2026-12-17,PYG,dummy
+EESS-0079,SH-10127349,Shell,Fernando de la Mora,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7700,2026-12-17,PYG,dummy
+EESS-0079,SH-10127349,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8690,2026-12-17,PYG,dummy
+EESS-0079,SH-10127349,Shell,Fernando de la Mora,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0079,SH-10127349,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8470,2026-12-17,PYG,dummy
+EESS-0080,SH-10127239,Shell,San Lorenzo,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7140,2026-12-17,PYG,dummy
+EESS-0080,SH-10127239,Shell,San Lorenzo,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7840,2026-12-17,PYG,dummy
+EESS-0080,SH-10127239,Shell,San Lorenzo,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8800,2026-12-17,PYG,dummy
+EESS-0080,SH-10127239,Shell,San Lorenzo,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0080,SH-10127239,Shell,San Lorenzo,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8250,2026-12-17,PYG,dummy
+EESS-0081,SH-10126944,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7260,2026-12-17,PYG,dummy
+EESS-0081,SH-10126944,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7910,2026-12-17,PYG,dummy
+EESS-0081,SH-10126944,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8720,2026-12-17,PYG,dummy
+EESS-0081,SH-10126944,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9260,2026-12-17,PYG,dummy
+EESS-0081,SH-10126944,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8280,2026-12-17,PYG,dummy
+EESS-0082,SH-10127036,Shell,San Lorenzo,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7350,2026-12-17,PYG,dummy
+EESS-0082,SH-10127036,Shell,San Lorenzo,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7930,2026-12-17,PYG,dummy
+EESS-0082,SH-10127036,Shell,San Lorenzo,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8590,2026-12-17,PYG,dummy
+EESS-0082,SH-10127036,Shell,San Lorenzo,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9330,2026-12-17,PYG,dummy
+EESS-0082,SH-10127036,Shell,San Lorenzo,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8280,2026-12-17,PYG,dummy
+EESS-0083,SH-10127322,Shell,Itauguá,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7280,2026-12-17,PYG,dummy
+EESS-0083,SH-10127322,Shell,Itauguá,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7820,2026-12-17,PYG,dummy
+EESS-0083,SH-10127322,Shell,Itauguá,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8590,2026-12-17,PYG,dummy
+EESS-0083,SH-10127322,Shell,Itauguá,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9240,2026-12-17,PYG,dummy
+EESS-0083,SH-10127322,Shell,Itauguá,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8310,2026-12-17,PYG,dummy
+EESS-0084,SH-10127279,Shell,Fernando de la Mora,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7270,2026-12-17,PYG,dummy
+EESS-0084,SH-10127279,Shell,Fernando de la Mora,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7750,2026-12-17,PYG,dummy
+EESS-0084,SH-10127279,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8610,2026-12-17,PYG,dummy
+EESS-0084,SH-10127279,Shell,Fernando de la Mora,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0084,SH-10127279,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8520,2026-12-17,PYG,dummy
+EESS-0085,SH-10127002,Shell,Fernando de la Mora,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7130,2026-12-17,PYG,dummy
+EESS-0085,SH-10127002,Shell,Fernando de la Mora,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7810,2026-12-17,PYG,dummy
+EESS-0085,SH-10127002,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8700,2026-12-17,PYG,dummy
+EESS-0085,SH-10127002,Shell,Fernando de la Mora,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9340,2026-12-17,PYG,dummy
+EESS-0085,SH-10127002,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8520,2026-12-17,PYG,dummy
+EESS-0086,SH-10127008,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7060,2026-12-17,PYG,dummy
+EESS-0086,SH-10127008,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7670,2026-12-17,PYG,dummy
+EESS-0086,SH-10127008,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8750,2026-12-17,PYG,dummy
+EESS-0086,SH-10127008,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9130,2026-12-17,PYG,dummy
+EESS-0086,SH-10127008,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8260,2026-12-17,PYG,dummy
+EESS-0087,SH-10126926,Shell,Ñemby,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7050,2026-12-17,PYG,dummy
+EESS-0087,SH-10126926,Shell,Ñemby,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7750,2026-12-17,PYG,dummy
+EESS-0087,SH-10126926,Shell,Ñemby,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8790,2026-12-17,PYG,dummy
+EESS-0087,SH-10126926,Shell,Ñemby,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9130,2026-12-17,PYG,dummy
+EESS-0087,SH-10126926,Shell,Ñemby,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8300,2026-12-17,PYG,dummy
+EESS-0088,SH-10127276,Shell,Lambaré,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7280,2026-12-17,PYG,dummy
+EESS-0088,SH-10127276,Shell,Lambaré,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7790,2026-12-17,PYG,dummy
+EESS-0088,SH-10127276,Shell,Lambaré,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8720,2026-12-17,PYG,dummy
+EESS-0088,SH-10127276,Shell,Lambaré,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0088,SH-10127276,Shell,Lambaré,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8420,2026-12-17,PYG,dummy
+EESS-0089,SH-10127051,Shell,Itauguá,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7050,2026-12-17,PYG,dummy
+EESS-0089,SH-10127051,Shell,Itauguá,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7680,2026-12-17,PYG,dummy
+EESS-0089,SH-10127051,Shell,Itauguá,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8570,2026-12-17,PYG,dummy
+EESS-0089,SH-10127051,Shell,Itauguá,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0089,SH-10127051,Shell,Itauguá,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8470,2026-12-17,PYG,dummy
+EESS-0090,SH-10127308,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7330,2026-12-17,PYG,dummy
+EESS-0090,SH-10127308,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7690,2026-12-17,PYG,dummy
+EESS-0090,SH-10127308,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8720,2026-12-17,PYG,dummy
+EESS-0090,SH-10127308,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9160,2026-12-17,PYG,dummy
+EESS-0090,SH-10127308,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8430,2026-12-17,PYG,dummy
+EESS-0091,SH-10127289,Shell,Fernando de la Mora,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7220,2026-12-17,PYG,dummy
+EESS-0091,SH-10127289,Shell,Fernando de la Mora,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7690,2026-12-17,PYG,dummy
+EESS-0091,SH-10127289,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8680,2026-12-17,PYG,dummy
+EESS-0091,SH-10127289,Shell,Fernando de la Mora,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9140,2026-12-17,PYG,dummy
+EESS-0091,SH-10127289,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8360,2026-12-17,PYG,dummy
+EESS-0092,SH-10126900,Shell,Guarambaré,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7330,2026-12-17,PYG,dummy
+EESS-0092,SH-10126900,Shell,Guarambaré,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7940,2026-12-17,PYG,dummy
+EESS-0092,SH-10126900,Shell,Guarambaré,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8800,2026-12-17,PYG,dummy
+EESS-0092,SH-10126900,Shell,Guarambaré,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0092,SH-10126900,Shell,Guarambaré,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8260,2026-12-17,PYG,dummy
+EESS-0093,SH-10126992,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7330,2026-12-17,PYG,dummy
+EESS-0093,SH-10126992,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7760,2026-12-17,PYG,dummy
+EESS-0093,SH-10126992,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8610,2026-12-17,PYG,dummy
+EESS-0093,SH-10126992,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0093,SH-10126992,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8460,2026-12-17,PYG,dummy
+EESS-0094,SH-10127167,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7080,2026-12-17,PYG,dummy
+EESS-0094,SH-10127167,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7760,2026-12-17,PYG,dummy
+EESS-0094,SH-10127167,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8790,2026-12-17,PYG,dummy
+EESS-0094,SH-10127167,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9320,2026-12-17,PYG,dummy
+EESS-0094,SH-10127167,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8380,2026-12-17,PYG,dummy
+EESS-0095,SH-10127225,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7240,2026-12-17,PYG,dummy
+EESS-0095,SH-10127225,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7880,2026-12-17,PYG,dummy
+EESS-0095,SH-10127225,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8590,2026-12-17,PYG,dummy
+EESS-0095,SH-10127225,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0095,SH-10127225,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8320,2026-12-17,PYG,dummy
+EESS-0096,SH-10127335,Shell,San Lorenzo,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7320,2026-12-17,PYG,dummy
+EESS-0096,SH-10127335,Shell,San Lorenzo,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7700,2026-12-17,PYG,dummy
+EESS-0096,SH-10127335,Shell,San Lorenzo,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8800,2026-12-17,PYG,dummy
+EESS-0096,SH-10127335,Shell,San Lorenzo,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0096,SH-10127335,Shell,San Lorenzo,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8530,2026-12-17,PYG,dummy
+EESS-0097,SH-10126906,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7180,2026-12-17,PYG,dummy
+EESS-0097,SH-10126906,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7650,2026-12-17,PYG,dummy
+EESS-0097,SH-10126906,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8600,2026-12-17,PYG,dummy
+EESS-0097,SH-10126906,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0097,SH-10126906,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8350,2026-12-17,PYG,dummy
+EESS-0098,SH-10126968,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7300,2026-12-17,PYG,dummy
+EESS-0098,SH-10126968,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7940,2026-12-17,PYG,dummy
+EESS-0098,SH-10126968,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8680,2026-12-17,PYG,dummy
+EESS-0098,SH-10126968,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0098,SH-10126968,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8520,2026-12-17,PYG,dummy
+EESS-0099,SH-10126932,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7280,2026-12-17,PYG,dummy
+EESS-0099,SH-10126932,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7900,2026-12-17,PYG,dummy
+EESS-0099,SH-10126932,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8620,2026-12-17,PYG,dummy
+EESS-0099,SH-10126932,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9300,2026-12-17,PYG,dummy
+EESS-0099,SH-10126932,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8470,2026-12-17,PYG,dummy
+EESS-0100,SH-10127195,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7080,2026-12-17,PYG,dummy
+EESS-0100,SH-10127195,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7770,2026-12-17,PYG,dummy
+EESS-0100,SH-10127195,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8820,2026-12-17,PYG,dummy
+EESS-0100,SH-10127195,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9200,2026-12-17,PYG,dummy
+EESS-0100,SH-10127195,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8320,2026-12-17,PYG,dummy
+EESS-0101,SH-10127256,Shell,Capiatá,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7110,2026-12-17,PYG,dummy
+EESS-0101,SH-10127256,Shell,Capiatá,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7910,2026-12-17,PYG,dummy
+EESS-0101,SH-10127256,Shell,Capiatá,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8840,2026-12-17,PYG,dummy
+EESS-0101,SH-10127256,Shell,Capiatá,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9140,2026-12-17,PYG,dummy
+EESS-0101,SH-10127256,Shell,Capiatá,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8510,2026-12-17,PYG,dummy
+EESS-0102,SH-10127205,Shell,San Antonio,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7300,2026-12-17,PYG,dummy
+EESS-0102,SH-10127205,Shell,San Antonio,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7920,2026-12-17,PYG,dummy
+EESS-0102,SH-10127205,Shell,San Antonio,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8620,2026-12-17,PYG,dummy
+EESS-0102,SH-10127205,Shell,San Antonio,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9260,2026-12-17,PYG,dummy
+EESS-0102,SH-10127205,Shell,San Antonio,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8310,2026-12-17,PYG,dummy
+EESS-0103,SH-10127290,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7170,2026-12-17,PYG,dummy
+EESS-0103,SH-10127290,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7750,2026-12-17,PYG,dummy
+EESS-0103,SH-10127290,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8630,2026-12-17,PYG,dummy
+EESS-0103,SH-10127290,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0103,SH-10127290,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8550,2026-12-17,PYG,dummy
+EESS-0104,SH-10127243,Shell,Areguá,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7290,2026-12-17,PYG,dummy
+EESS-0104,SH-10127243,Shell,Areguá,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7730,2026-12-17,PYG,dummy
+EESS-0104,SH-10127243,Shell,Areguá,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8660,2026-12-17,PYG,dummy
+EESS-0104,SH-10127243,Shell,Areguá,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0104,SH-10127243,Shell,Areguá,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8370,2026-12-17,PYG,dummy
+EESS-0105,SH-10127282,Shell,Ñemby,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7260,2026-12-17,PYG,dummy
+EESS-0105,SH-10127282,Shell,Ñemby,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7910,2026-12-17,PYG,dummy
+EESS-0105,SH-10127282,Shell,Ñemby,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8720,2026-12-17,PYG,dummy
+EESS-0105,SH-10127282,Shell,Ñemby,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9050,2026-12-17,PYG,dummy
+EESS-0105,SH-10127282,Shell,Ñemby,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8280,2026-12-17,PYG,dummy
+EESS-0106,SH-10126925,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7330,2026-12-17,PYG,dummy
+EESS-0106,SH-10126925,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7730,2026-12-17,PYG,dummy
+EESS-0106,SH-10126925,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8600,2026-12-17,PYG,dummy
+EESS-0106,SH-10126925,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9130,2026-12-17,PYG,dummy
+EESS-0106,SH-10126925,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8260,2026-12-17,PYG,dummy
+EESS-0107,SH-10126982,Shell,Mariano Roque Alonso,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7080,2026-12-17,PYG,dummy
+EESS-0107,SH-10126982,Shell,Mariano Roque Alonso,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7840,2026-12-17,PYG,dummy
+EESS-0107,SH-10126982,Shell,Mariano Roque Alonso,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8680,2026-12-17,PYG,dummy
+EESS-0107,SH-10126982,Shell,Mariano Roque Alonso,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9300,2026-12-17,PYG,dummy
+EESS-0107,SH-10126982,Shell,Mariano Roque Alonso,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8350,2026-12-17,PYG,dummy
+EESS-0108,SH-10127180,Shell,Luque,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7180,2026-12-17,PYG,dummy
+EESS-0108,SH-10127180,Shell,Luque,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7840,2026-12-17,PYG,dummy
+EESS-0108,SH-10127180,Shell,Luque,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8710,2026-12-17,PYG,dummy
+EESS-0108,SH-10127180,Shell,Luque,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9330,2026-12-17,PYG,dummy
+EESS-0108,SH-10127180,Shell,Luque,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8430,2026-12-17,PYG,dummy
+EESS-0109,GP-hK3s7RWz_8,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7110,2026-12-17,PYG,dummy
+EESS-0109,GP-hK3s7RWz_8,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7730,2026-12-17,PYG,dummy
+EESS-0109,GP-hK3s7RWz_8,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8560,2026-12-17,PYG,dummy
+EESS-0109,GP-hK3s7RWz_8,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0109,GP-hK3s7RWz_8,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8250,2026-12-17,PYG,dummy
+EESS-0110,SH-10127247,Shell,Limpio,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7210,2026-12-17,PYG,dummy
+EESS-0110,SH-10127247,Shell,Limpio,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7940,2026-12-17,PYG,dummy
+EESS-0110,SH-10127247,Shell,Limpio,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8800,2026-12-17,PYG,dummy
+EESS-0110,SH-10127247,Shell,Limpio,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9280,2026-12-17,PYG,dummy
+EESS-0110,SH-10127247,Shell,Limpio,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8550,2026-12-17,PYG,dummy
+EESS-0111,SH-10126920,Shell,Asunción,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7280,2026-12-17,PYG,dummy
+EESS-0111,SH-10126920,Shell,Asunción,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7880,2026-12-17,PYG,dummy
+EESS-0111,SH-10126920,Shell,Asunción,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8760,2026-12-17,PYG,dummy
+EESS-0111,SH-10126920,Shell,Asunción,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9180,2026-12-17,PYG,dummy
+EESS-0111,SH-10126920,Shell,Asunción,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8270,2026-12-17,PYG,dummy
+EESS-0112,SH-10127305,Shell,Luque,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7350,2026-12-17,PYG,dummy
+EESS-0112,SH-10127305,Shell,Luque,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7860,2026-12-17,PYG,dummy
+EESS-0112,SH-10127305,Shell,Luque,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8840,2026-12-17,PYG,dummy
+EESS-0112,SH-10127305,Shell,Luque,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9150,2026-12-17,PYG,dummy
+EESS-0112,SH-10127305,Shell,Luque,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8460,2026-12-17,PYG,dummy
+EESS-0113,SH-10127343,Shell,Ypacaraí,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7320,2026-12-17,PYG,dummy
+EESS-0113,SH-10127343,Shell,Ypacaraí,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7680,2026-12-17,PYG,dummy
+EESS-0113,SH-10127343,Shell,Ypacaraí,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8780,2026-12-17,PYG,dummy
+EESS-0113,SH-10127343,Shell,Ypacaraí,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0113,SH-10127343,Shell,Ypacaraí,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8410,2026-12-17,PYG,dummy
+EESS-0114,SH-10127191,Shell,Itá,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7140,2026-12-17,PYG,dummy
+EESS-0114,SH-10127191,Shell,Itá,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7860,2026-12-17,PYG,dummy
+EESS-0114,SH-10127191,Shell,Itá,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8680,2026-12-17,PYG,dummy
+EESS-0114,SH-10127191,Shell,Itá,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9270,2026-12-17,PYG,dummy
+EESS-0114,SH-10127191,Shell,Itá,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8340,2026-12-17,PYG,dummy
+EESS-0115,SH-10130602,Shell,Fernando de la Mora,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7220,2026-12-17,PYG,dummy
+EESS-0115,SH-10130602,Shell,Fernando de la Mora,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7690,2026-12-17,PYG,dummy
+EESS-0115,SH-10130602,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8610,2026-12-17,PYG,dummy
+EESS-0115,SH-10130602,Shell,Fernando de la Mora,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9350,2026-12-17,PYG,dummy
+EESS-0115,SH-10130602,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8370,2026-12-17,PYG,dummy
+EESS-0116,SH-10126936,Shell,Asunción,Asunción,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7260,2026-12-17,PYG,dummy
+EESS-0116,SH-10126936,Shell,Asunción,Asunción,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7880,2026-12-17,PYG,dummy
+EESS-0116,SH-10126936,Shell,Asunción,Asunción,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8830,2026-12-17,PYG,dummy
+EESS-0116,SH-10126936,Shell,Asunción,Asunción,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9230,2026-12-17,PYG,dummy
+EESS-0116,SH-10126936,Shell,Asunción,Asunción,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8340,2026-12-17,PYG,dummy
+EESS-0117,SH-10126899,Shell,Mariano Roque Alonso,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7170,2026-12-17,PYG,dummy
+EESS-0117,SH-10126899,Shell,Mariano Roque Alonso,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7820,2026-12-17,PYG,dummy
+EESS-0117,SH-10126899,Shell,Mariano Roque Alonso,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8810,2026-12-17,PYG,dummy
+EESS-0117,SH-10126899,Shell,Mariano Roque Alonso,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,si,9140,2026-12-17,PYG,dummy
+EESS-0117,SH-10126899,Shell,Mariano Roque Alonso,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8310,2026-12-17,PYG,dummy
+EESS-0118,GP-GnYUSht5Mg,Shell,Fernando de la Mora,Central,Metropolitana,Regular,Shell,Nafta 95 / Shell Regular,si,7180,2026-12-17,PYG,dummy
+EESS-0118,GP-GnYUSht5Mg,Shell,Fernando de la Mora,Central,Metropolitana,Super,Shell,Nafta 98 / Shell Super,si,7900,2026-12-17,PYG,dummy
+EESS-0118,GP-GnYUSht5Mg,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8730,2026-12-17,PYG,dummy
+EESS-0118,GP-GnYUSht5Mg,Shell,Fernando de la Mora,Central,Metropolitana,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0118,GP-GnYUSht5Mg,Shell,Fernando de la Mora,Central,Metropolitana,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8350,2026-12-17,PYG,dummy
+EESS-0119,SH-10126950,Shell,Caacupé,Cordillera,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7190,2026-12-17,PYG,dummy
+EESS-0119,SH-10126950,Shell,Caacupé,Cordillera,Norte,Super,Shell,Nafta 98 / Shell Super,si,7790,2026-12-17,PYG,dummy
+EESS-0119,SH-10126950,Shell,Caacupé,Cordillera,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8690,2026-12-17,PYG,dummy
+EESS-0119,SH-10126950,Shell,Caacupé,Cordillera,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0119,SH-10126950,Shell,Caacupé,Cordillera,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8410,2026-12-17,PYG,dummy
+EESS-0120,GP-5ghSi4Kf6E,Shell,Capiíbary,San Pedro,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7200,2026-12-17,PYG,dummy
+EESS-0120,GP-5ghSi4Kf6E,Shell,Capiíbary,San Pedro,Norte,Super,Shell,Nafta 98 / Shell Super,si,7900,2026-12-17,PYG,dummy
+EESS-0120,GP-5ghSi4Kf6E,Shell,Capiíbary,San Pedro,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8830,2026-12-17,PYG,dummy
+EESS-0120,GP-5ghSi4Kf6E,Shell,Capiíbary,San Pedro,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0120,GP-5ghSi4Kf6E,Shell,Capiíbary,San Pedro,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8480,2026-12-17,PYG,dummy
+EESS-0121,SH-10127257,Shell,Coronel Oviedo,Caaguazú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7100,2026-12-17,PYG,dummy
+EESS-0121,SH-10127257,Shell,Coronel Oviedo,Caaguazú,Este,Super,Shell,Nafta 98 / Shell Super,si,7860,2026-12-17,PYG,dummy
+EESS-0121,SH-10127257,Shell,Coronel Oviedo,Caaguazú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8570,2026-12-17,PYG,dummy
+EESS-0121,SH-10127257,Shell,Coronel Oviedo,Caaguazú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9260,2026-12-17,PYG,dummy
+EESS-0121,SH-10127257,Shell,Coronel Oviedo,Caaguazú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8450,2026-12-17,PYG,dummy
+EESS-0122,SH-10126955,Shell,San Estanislao,San Pedro,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7240,2026-12-17,PYG,dummy
+EESS-0122,SH-10126955,Shell,San Estanislao,San Pedro,Norte,Super,Shell,Nafta 98 / Shell Super,si,7750,2026-12-17,PYG,dummy
+EESS-0122,SH-10126955,Shell,San Estanislao,San Pedro,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8570,2026-12-17,PYG,dummy
+EESS-0122,SH-10126955,Shell,San Estanislao,San Pedro,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0122,SH-10126955,Shell,San Estanislao,San Pedro,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8490,2026-12-17,PYG,dummy
+EESS-0123,SH-10127327,Shell,Coronel Oviedo,Caaguazú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7120,2026-12-17,PYG,dummy
+EESS-0123,SH-10127327,Shell,Coronel Oviedo,Caaguazú,Este,Super,Shell,Nafta 98 / Shell Super,si,7860,2026-12-17,PYG,dummy
+EESS-0123,SH-10127327,Shell,Coronel Oviedo,Caaguazú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8640,2026-12-17,PYG,dummy
+EESS-0123,SH-10127327,Shell,Coronel Oviedo,Caaguazú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9110,2026-12-17,PYG,dummy
+EESS-0123,SH-10127327,Shell,Coronel Oviedo,Caaguazú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8290,2026-12-17,PYG,dummy
+EESS-0124,SH-10126929,Shell,Coronel Oviedo,Caaguazú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7050,2026-12-17,PYG,dummy
+EESS-0124,SH-10126929,Shell,Coronel Oviedo,Caaguazú,Este,Super,Shell,Nafta 98 / Shell Super,si,7660,2026-12-17,PYG,dummy
+EESS-0124,SH-10126929,Shell,Coronel Oviedo,Caaguazú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8620,2026-12-17,PYG,dummy
+EESS-0124,SH-10126929,Shell,Coronel Oviedo,Caaguazú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0124,SH-10126929,Shell,Coronel Oviedo,Caaguazú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8440,2026-12-17,PYG,dummy
+EESS-0125,SH-10127271,Shell,Caaguazú,Caaguazú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7320,2026-12-17,PYG,dummy
+EESS-0125,SH-10127271,Shell,Caaguazú,Caaguazú,Este,Super,Shell,Nafta 98 / Shell Super,si,7890,2026-12-17,PYG,dummy
+EESS-0125,SH-10127271,Shell,Caaguazú,Caaguazú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8570,2026-12-17,PYG,dummy
+EESS-0125,SH-10127271,Shell,Caaguazú,Caaguazú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9330,2026-12-17,PYG,dummy
+EESS-0125,SH-10127271,Shell,Caaguazú,Caaguazú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8450,2026-12-17,PYG,dummy
+EESS-0126,SH-10126948,Shell,Caaguazú,Caaguazú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7230,2026-12-17,PYG,dummy
+EESS-0126,SH-10126948,Shell,Caaguazú,Caaguazú,Este,Super,Shell,Nafta 98 / Shell Super,si,7710,2026-12-17,PYG,dummy
+EESS-0126,SH-10126948,Shell,Caaguazú,Caaguazú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8770,2026-12-17,PYG,dummy
+EESS-0126,SH-10126948,Shell,Caaguazú,Caaguazú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0126,SH-10126948,Shell,Caaguazú,Caaguazú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8400,2026-12-17,PYG,dummy
+EESS-0127,SH-10130624,Shell,Caaguazú,Caaguazú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7170,2026-12-17,PYG,dummy
+EESS-0127,SH-10130624,Shell,Caaguazú,Caaguazú,Este,Super,Shell,Nafta 98 / Shell Super,si,7720,2026-12-17,PYG,dummy
+EESS-0127,SH-10130624,Shell,Caaguazú,Caaguazú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8590,2026-12-17,PYG,dummy
+EESS-0127,SH-10130624,Shell,Caaguazú,Caaguazú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0127,SH-10130624,Shell,Caaguazú,Caaguazú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8250,2026-12-17,PYG,dummy
+EESS-0128,SH-10126939,Shell,Caaguazú,Caaguazú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7330,2026-12-17,PYG,dummy
+EESS-0128,SH-10126939,Shell,Caaguazú,Caaguazú,Este,Super,Shell,Nafta 98 / Shell Super,si,7890,2026-12-17,PYG,dummy
+EESS-0128,SH-10126939,Shell,Caaguazú,Caaguazú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8820,2026-12-17,PYG,dummy
+EESS-0128,SH-10126939,Shell,Caaguazú,Caaguazú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0128,SH-10126939,Shell,Caaguazú,Caaguazú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8280,2026-12-17,PYG,dummy
+EESS-0129,SH-10130603,Shell,San Estanislao,San Pedro,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7290,2026-12-17,PYG,dummy
+EESS-0129,SH-10130603,Shell,San Estanislao,San Pedro,Norte,Super,Shell,Nafta 98 / Shell Super,si,7780,2026-12-17,PYG,dummy
+EESS-0129,SH-10130603,Shell,San Estanislao,San Pedro,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8620,2026-12-17,PYG,dummy
+EESS-0129,SH-10130603,Shell,San Estanislao,San Pedro,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9350,2026-12-17,PYG,dummy
+EESS-0129,SH-10130603,Shell,San Estanislao,San Pedro,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8470,2026-12-17,PYG,dummy
+EESS-0130,SH-10130606,Shell,Simón Bolívar,Caaguazú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7210,2026-12-17,PYG,dummy
+EESS-0130,SH-10130606,Shell,Simón Bolívar,Caaguazú,Este,Super,Shell,Nafta 98 / Shell Super,si,7790,2026-12-17,PYG,dummy
+EESS-0130,SH-10130606,Shell,Simón Bolívar,Caaguazú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8560,2026-12-17,PYG,dummy
+EESS-0130,SH-10130606,Shell,Simón Bolívar,Caaguazú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9340,2026-12-17,PYG,dummy
+EESS-0130,SH-10130606,Shell,Simón Bolívar,Caaguazú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8520,2026-12-17,PYG,dummy
+EESS-0131,GP-07BhxyfnOo,Shell,Caaguazú,Caaguazú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7080,2026-12-17,PYG,dummy
+EESS-0131,GP-07BhxyfnOo,Shell,Caaguazú,Caaguazú,Este,Super,Shell,Nafta 98 / Shell Super,si,7790,2026-12-17,PYG,dummy
+EESS-0131,GP-07BhxyfnOo,Shell,Caaguazú,Caaguazú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8590,2026-12-17,PYG,dummy
+EESS-0131,GP-07BhxyfnOo,Shell,Caaguazú,Caaguazú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0131,GP-07BhxyfnOo,Shell,Caaguazú,Caaguazú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8460,2026-12-17,PYG,dummy
+EESS-0132,SH-10130608,Shell,Caaguazú,Caaguazú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7210,2026-12-17,PYG,dummy
+EESS-0132,SH-10130608,Shell,Caaguazú,Caaguazú,Este,Super,Shell,Nafta 98 / Shell Super,si,7820,2026-12-17,PYG,dummy
+EESS-0132,SH-10130608,Shell,Caaguazú,Caaguazú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8740,2026-12-17,PYG,dummy
+EESS-0132,SH-10130608,Shell,Caaguazú,Caaguazú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9290,2026-12-17,PYG,dummy
+EESS-0132,SH-10130608,Shell,Caaguazú,Caaguazú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8530,2026-12-17,PYG,dummy
+EESS-0133,SH-10127016,Shell,Minga Guazú,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7190,2026-12-17,PYG,dummy
+EESS-0133,SH-10127016,Shell,Minga Guazú,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7840,2026-12-17,PYG,dummy
+EESS-0133,SH-10127016,Shell,Minga Guazú,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8810,2026-12-17,PYG,dummy
+EESS-0133,SH-10127016,Shell,Minga Guazú,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0133,SH-10127016,Shell,Minga Guazú,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8410,2026-12-17,PYG,dummy
+EESS-0134,SH-10127234,Shell,Mbaracayu,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7180,2026-12-17,PYG,dummy
+EESS-0134,SH-10127234,Shell,Mbaracayu,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7910,2026-12-17,PYG,dummy
+EESS-0134,SH-10127234,Shell,Mbaracayu,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8840,2026-12-17,PYG,dummy
+EESS-0134,SH-10127234,Shell,Mbaracayu,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9330,2026-12-17,PYG,dummy
+EESS-0134,SH-10127234,Shell,Mbaracayu,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8300,2026-12-17,PYG,dummy
+EESS-0135,SH-10126966,Shell,Doctor Juan León Mallorquín,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7280,2026-12-17,PYG,dummy
+EESS-0135,SH-10126966,Shell,Doctor Juan León Mallorquín,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7920,2026-12-17,PYG,dummy
+EESS-0135,SH-10126966,Shell,Doctor Juan León Mallorquín,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8700,2026-12-17,PYG,dummy
+EESS-0135,SH-10126966,Shell,Doctor Juan León Mallorquín,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9290,2026-12-17,PYG,dummy
+EESS-0135,SH-10126966,Shell,Doctor Juan León Mallorquín,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8320,2026-12-17,PYG,dummy
+EESS-0136,SH-10127173,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7310,2026-12-17,PYG,dummy
+EESS-0136,SH-10127173,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7850,2026-12-17,PYG,dummy
+EESS-0136,SH-10127173,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8630,2026-12-17,PYG,dummy
+EESS-0136,SH-10127173,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0136,SH-10127173,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8410,2026-12-17,PYG,dummy
+EESS-0137,SH-10127200,Shell,Doctor Juan Eulogio Estigarribia,Caaguazú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7200,2026-12-17,PYG,dummy
+EESS-0137,SH-10127200,Shell,Doctor Juan Eulogio Estigarribia,Caaguazú,Este,Super,Shell,Nafta 98 / Shell Super,si,7850,2026-12-17,PYG,dummy
+EESS-0137,SH-10127200,Shell,Doctor Juan Eulogio Estigarribia,Caaguazú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8620,2026-12-17,PYG,dummy
+EESS-0137,SH-10127200,Shell,Doctor Juan Eulogio Estigarribia,Caaguazú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9070,2026-12-17,PYG,dummy
+EESS-0137,SH-10127200,Shell,Doctor Juan Eulogio Estigarribia,Caaguazú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8470,2026-12-17,PYG,dummy
+EESS-0138,SH-10130645,Shell,Minga Porá,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7140,2026-12-17,PYG,dummy
+EESS-0138,SH-10130645,Shell,Minga Porá,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7720,2026-12-17,PYG,dummy
+EESS-0138,SH-10130645,Shell,Minga Porá,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8630,2026-12-17,PYG,dummy
+EESS-0138,SH-10130645,Shell,Minga Porá,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9330,2026-12-17,PYG,dummy
+EESS-0138,SH-10130645,Shell,Minga Porá,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8420,2026-12-17,PYG,dummy
+EESS-0139,SH-10127240,Shell,Minga Guazú,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7070,2026-12-17,PYG,dummy
+EESS-0139,SH-10127240,Shell,Minga Guazú,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7690,2026-12-17,PYG,dummy
+EESS-0139,SH-10127240,Shell,Minga Guazú,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8590,2026-12-17,PYG,dummy
+EESS-0139,SH-10127240,Shell,Minga Guazú,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9270,2026-12-17,PYG,dummy
+EESS-0139,SH-10127240,Shell,Minga Guazú,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8290,2026-12-17,PYG,dummy
+EESS-0140,SH-10130609,Shell,Itakyry,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7270,2026-12-17,PYG,dummy
+EESS-0140,SH-10130609,Shell,Itakyry,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7710,2026-12-17,PYG,dummy
+EESS-0140,SH-10130609,Shell,Itakyry,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8570,2026-12-17,PYG,dummy
+EESS-0140,SH-10130609,Shell,Itakyry,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9150,2026-12-17,PYG,dummy
+EESS-0140,SH-10130609,Shell,Itakyry,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8420,2026-12-17,PYG,dummy
+EESS-0141,SH-10130622,Shell,Itakyry,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7190,2026-12-17,PYG,dummy
+EESS-0141,SH-10130622,Shell,Itakyry,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7780,2026-12-17,PYG,dummy
+EESS-0141,SH-10130622,Shell,Itakyry,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8560,2026-12-17,PYG,dummy
+EESS-0141,SH-10130622,Shell,Itakyry,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9180,2026-12-17,PYG,dummy
+EESS-0141,SH-10130622,Shell,Itakyry,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8370,2026-12-17,PYG,dummy
+EESS-0142,GP-T55LSqWIjQ,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7330,2026-12-17,PYG,dummy
+EESS-0142,GP-T55LSqWIjQ,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7890,2026-12-17,PYG,dummy
+EESS-0142,GP-T55LSqWIjQ,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8730,2026-12-17,PYG,dummy
+EESS-0142,GP-T55LSqWIjQ,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0142,GP-T55LSqWIjQ,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8250,2026-12-17,PYG,dummy
+EESS-0143,SH-10127248,Shell,Minga Guazú,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7320,2026-12-17,PYG,dummy
+EESS-0143,SH-10127248,Shell,Minga Guazú,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7930,2026-12-17,PYG,dummy
+EESS-0143,SH-10127248,Shell,Minga Guazú,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8790,2026-12-17,PYG,dummy
+EESS-0143,SH-10127248,Shell,Minga Guazú,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9200,2026-12-17,PYG,dummy
+EESS-0143,SH-10127248,Shell,Minga Guazú,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8250,2026-12-17,PYG,dummy
+EESS-0144,SH-10130607,Shell,Minga Guazú,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7350,2026-12-17,PYG,dummy
+EESS-0144,SH-10130607,Shell,Minga Guazú,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7760,2026-12-17,PYG,dummy
+EESS-0144,SH-10130607,Shell,Minga Guazú,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8640,2026-12-17,PYG,dummy
+EESS-0144,SH-10130607,Shell,Minga Guazú,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0144,SH-10130607,Shell,Minga Guazú,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8520,2026-12-17,PYG,dummy
+EESS-0145,GP-P9lM1pbE8I,Shell,Itakyry,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7330,2026-12-17,PYG,dummy
+EESS-0145,GP-P9lM1pbE8I,Shell,Itakyry,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7950,2026-12-17,PYG,dummy
+EESS-0145,GP-P9lM1pbE8I,Shell,Itakyry,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8810,2026-12-17,PYG,dummy
+EESS-0145,GP-P9lM1pbE8I,Shell,Itakyry,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9280,2026-12-17,PYG,dummy
+EESS-0145,GP-P9lM1pbE8I,Shell,Itakyry,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8480,2026-12-17,PYG,dummy
+EESS-0146,GP-imKD3YP498,Shell Power,Minga Guazú,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7220,2026-12-17,PYG,dummy
+EESS-0146,GP-imKD3YP498,Shell Power,Minga Guazú,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7900,2026-12-17,PYG,dummy
+EESS-0146,GP-imKD3YP498,Shell Power,Minga Guazú,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8740,2026-12-17,PYG,dummy
+EESS-0146,GP-imKD3YP498,Shell Power,Minga Guazú,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0146,GP-imKD3YP498,Shell Power,Minga Guazú,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8400,2026-12-17,PYG,dummy
+EESS-0147,SH-10127224,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7120,2026-12-17,PYG,dummy
+EESS-0147,SH-10127224,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7730,2026-12-17,PYG,dummy
+EESS-0147,SH-10127224,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8680,2026-12-17,PYG,dummy
+EESS-0147,SH-10127224,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9170,2026-12-17,PYG,dummy
+EESS-0147,SH-10127224,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8350,2026-12-17,PYG,dummy
+EESS-0148,SH-10127170,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7260,2026-12-17,PYG,dummy
+EESS-0148,SH-10127170,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7860,2026-12-17,PYG,dummy
+EESS-0148,SH-10127170,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8800,2026-12-17,PYG,dummy
+EESS-0148,SH-10127170,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9100,2026-12-17,PYG,dummy
+EESS-0148,SH-10127170,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8510,2026-12-17,PYG,dummy
+EESS-0149,SH-10127206,Shell,Hernandarias,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7190,2026-12-17,PYG,dummy
+EESS-0149,SH-10127206,Shell,Hernandarias,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7940,2026-12-17,PYG,dummy
+EESS-0149,SH-10127206,Shell,Hernandarias,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8590,2026-12-17,PYG,dummy
+EESS-0149,SH-10127206,Shell,Hernandarias,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0149,SH-10127206,Shell,Hernandarias,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8420,2026-12-17,PYG,dummy
+EESS-0150,SH-10126999,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7050,2026-12-17,PYG,dummy
+EESS-0150,SH-10126999,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7940,2026-12-17,PYG,dummy
+EESS-0150,SH-10126999,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8670,2026-12-17,PYG,dummy
+EESS-0150,SH-10126999,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9260,2026-12-17,PYG,dummy
+EESS-0150,SH-10126999,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8250,2026-12-17,PYG,dummy
+EESS-0151,SH-10130630,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7070,2026-12-17,PYG,dummy
+EESS-0151,SH-10130630,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7850,2026-12-17,PYG,dummy
+EESS-0151,SH-10130630,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8680,2026-12-17,PYG,dummy
+EESS-0151,SH-10130630,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9190,2026-12-17,PYG,dummy
+EESS-0151,SH-10130630,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8300,2026-12-17,PYG,dummy
+EESS-0152,SH-10126935,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7060,2026-12-17,PYG,dummy
+EESS-0152,SH-10126935,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7730,2026-12-17,PYG,dummy
+EESS-0152,SH-10126935,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8670,2026-12-17,PYG,dummy
+EESS-0152,SH-10126935,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9190,2026-12-17,PYG,dummy
+EESS-0152,SH-10126935,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8350,2026-12-17,PYG,dummy
+EESS-0153,SH-10126972,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7150,2026-12-17,PYG,dummy
+EESS-0153,SH-10126972,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7890,2026-12-17,PYG,dummy
+EESS-0153,SH-10126972,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8830,2026-12-17,PYG,dummy
+EESS-0153,SH-10126972,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9290,2026-12-17,PYG,dummy
+EESS-0153,SH-10126972,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8550,2026-12-17,PYG,dummy
+EESS-0154,SH-10127345,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7310,2026-12-17,PYG,dummy
+EESS-0154,SH-10127345,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7780,2026-12-17,PYG,dummy
+EESS-0154,SH-10127345,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8630,2026-12-17,PYG,dummy
+EESS-0154,SH-10127345,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0154,SH-10127345,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8400,2026-12-17,PYG,dummy
+EESS-0155,SH-10126909,Shell,Presidente Franco,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7050,2026-12-17,PYG,dummy
+EESS-0155,SH-10126909,Shell,Presidente Franco,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7880,2026-12-17,PYG,dummy
+EESS-0155,SH-10126909,Shell,Presidente Franco,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8720,2026-12-17,PYG,dummy
+EESS-0155,SH-10126909,Shell,Presidente Franco,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9350,2026-12-17,PYG,dummy
+EESS-0155,SH-10126909,Shell,Presidente Franco,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8360,2026-12-17,PYG,dummy
+EESS-0156,SH-10126997,Shell,Presidente Franco,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7120,2026-12-17,PYG,dummy
+EESS-0156,SH-10126997,Shell,Presidente Franco,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7850,2026-12-17,PYG,dummy
+EESS-0156,SH-10126997,Shell,Presidente Franco,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8570,2026-12-17,PYG,dummy
+EESS-0156,SH-10126997,Shell,Presidente Franco,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0156,SH-10126997,Shell,Presidente Franco,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8450,2026-12-17,PYG,dummy
+EESS-0157,SH-10126993,Shell,Presidente Franco,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7060,2026-12-17,PYG,dummy
+EESS-0157,SH-10126993,Shell,Presidente Franco,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7890,2026-12-17,PYG,dummy
+EESS-0157,SH-10126993,Shell,Presidente Franco,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8550,2026-12-17,PYG,dummy
+EESS-0157,SH-10126993,Shell,Presidente Franco,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0157,SH-10126993,Shell,Presidente Franco,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8310,2026-12-17,PYG,dummy
+EESS-0158,SH-10127039,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7310,2026-12-17,PYG,dummy
+EESS-0158,SH-10127039,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7650,2026-12-17,PYG,dummy
+EESS-0158,SH-10127039,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8740,2026-12-17,PYG,dummy
+EESS-0158,SH-10127039,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9090,2026-12-17,PYG,dummy
+EESS-0158,SH-10127039,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8400,2026-12-17,PYG,dummy
+EESS-0159,SH-10130619,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7260,2026-12-17,PYG,dummy
+EESS-0159,SH-10130619,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7680,2026-12-17,PYG,dummy
+EESS-0159,SH-10130619,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8730,2026-12-17,PYG,dummy
+EESS-0159,SH-10130619,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0159,SH-10130619,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8390,2026-12-17,PYG,dummy
+EESS-0160,SH-10127328,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7270,2026-12-17,PYG,dummy
+EESS-0160,SH-10127328,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7730,2026-12-17,PYG,dummy
+EESS-0160,SH-10127328,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8790,2026-12-17,PYG,dummy
+EESS-0160,SH-10127328,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9240,2026-12-17,PYG,dummy
+EESS-0160,SH-10127328,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8440,2026-12-17,PYG,dummy
+EESS-0161,SH-10130625,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7350,2026-12-17,PYG,dummy
+EESS-0161,SH-10130625,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7880,2026-12-17,PYG,dummy
+EESS-0161,SH-10130625,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8770,2026-12-17,PYG,dummy
+EESS-0161,SH-10130625,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9310,2026-12-17,PYG,dummy
+EESS-0161,SH-10130625,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8300,2026-12-17,PYG,dummy
+EESS-0162,SH-10127162,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7350,2026-12-17,PYG,dummy
+EESS-0162,SH-10127162,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7740,2026-12-17,PYG,dummy
+EESS-0162,SH-10127162,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8580,2026-12-17,PYG,dummy
+EESS-0162,SH-10127162,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9340,2026-12-17,PYG,dummy
+EESS-0162,SH-10127162,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8340,2026-12-17,PYG,dummy
+EESS-0163,SH-10126934,Shell,Hernandarias,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7230,2026-12-17,PYG,dummy
+EESS-0163,SH-10126934,Shell,Hernandarias,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7860,2026-12-17,PYG,dummy
+EESS-0163,SH-10126934,Shell,Hernandarias,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8840,2026-12-17,PYG,dummy
+EESS-0163,SH-10126934,Shell,Hernandarias,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0163,SH-10126934,Shell,Hernandarias,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8370,2026-12-17,PYG,dummy
+EESS-0164,SH-10126951,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7350,2026-12-17,PYG,dummy
+EESS-0164,SH-10126951,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7870,2026-12-17,PYG,dummy
+EESS-0164,SH-10126951,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8610,2026-12-17,PYG,dummy
+EESS-0164,SH-10126951,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9270,2026-12-17,PYG,dummy
+EESS-0164,SH-10126951,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8510,2026-12-17,PYG,dummy
+EESS-0165,SH-10130637,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7250,2026-12-17,PYG,dummy
+EESS-0165,SH-10130637,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7720,2026-12-17,PYG,dummy
+EESS-0165,SH-10130637,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8580,2026-12-17,PYG,dummy
+EESS-0165,SH-10130637,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0165,SH-10130637,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8340,2026-12-17,PYG,dummy
+EESS-0166,SH-10127259,Shell,Hernandarias,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7320,2026-12-17,PYG,dummy
+EESS-0166,SH-10127259,Shell,Hernandarias,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7860,2026-12-17,PYG,dummy
+EESS-0166,SH-10127259,Shell,Hernandarias,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8740,2026-12-17,PYG,dummy
+EESS-0166,SH-10127259,Shell,Hernandarias,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0166,SH-10127259,Shell,Hernandarias,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8500,2026-12-17,PYG,dummy
+EESS-0167,GP-Vd31fFllDc,Shell,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7230,2026-12-17,PYG,dummy
+EESS-0167,GP-Vd31fFllDc,Shell,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7900,2026-12-17,PYG,dummy
+EESS-0167,GP-Vd31fFllDc,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8560,2026-12-17,PYG,dummy
+EESS-0167,GP-Vd31fFllDc,Shell,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9180,2026-12-17,PYG,dummy
+EESS-0167,GP-Vd31fFllDc,Shell,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8460,2026-12-17,PYG,dummy
+EESS-0168,GP-wVugknwQ-4,Shell,Hernandarias,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7160,2026-12-17,PYG,dummy
+EESS-0168,GP-wVugknwQ-4,Shell,Hernandarias,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7670,2026-12-17,PYG,dummy
+EESS-0168,GP-wVugknwQ-4,Shell,Hernandarias,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8710,2026-12-17,PYG,dummy
+EESS-0168,GP-wVugknwQ-4,Shell,Hernandarias,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0168,GP-wVugknwQ-4,Shell,Hernandarias,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8250,2026-12-17,PYG,dummy
+EESS-0169,GP-BR0kPYbMvI,Shell,Presidente Franco,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7320,2026-12-17,PYG,dummy
+EESS-0169,GP-BR0kPYbMvI,Shell,Presidente Franco,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7780,2026-12-17,PYG,dummy
+EESS-0169,GP-BR0kPYbMvI,Shell,Presidente Franco,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8810,2026-12-17,PYG,dummy
+EESS-0169,GP-BR0kPYbMvI,Shell,Presidente Franco,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9180,2026-12-17,PYG,dummy
+EESS-0169,GP-BR0kPYbMvI,Shell,Presidente Franco,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8550,2026-12-17,PYG,dummy
+EESS-0170,GP-IrnQL2ySzg,Shell Bahía,Ciudad del Este,Alto Paraná,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7160,2026-12-17,PYG,dummy
+EESS-0170,GP-IrnQL2ySzg,Shell Bahía,Ciudad del Este,Alto Paraná,Este,Super,Shell,Nafta 98 / Shell Super,si,7850,2026-12-17,PYG,dummy
+EESS-0170,GP-IrnQL2ySzg,Shell Bahía,Ciudad del Este,Alto Paraná,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8830,2026-12-17,PYG,dummy
+EESS-0170,GP-IrnQL2ySzg,Shell Bahía,Ciudad del Este,Alto Paraná,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0170,GP-IrnQL2ySzg,Shell Bahía,Ciudad del Este,Alto Paraná,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8470,2026-12-17,PYG,dummy
+EESS-0171,SH-10127249,Shell,General Isidoro Resquin,San Pedro,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7090,2026-12-17,PYG,dummy
+EESS-0171,SH-10127249,Shell,General Isidoro Resquin,San Pedro,Norte,Super,Shell,Nafta 98 / Shell Super,si,7780,2026-12-17,PYG,dummy
+EESS-0171,SH-10127249,Shell,General Isidoro Resquin,San Pedro,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8600,2026-12-17,PYG,dummy
+EESS-0171,SH-10127249,Shell,General Isidoro Resquin,San Pedro,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0171,SH-10127249,Shell,General Isidoro Resquin,San Pedro,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8550,2026-12-17,PYG,dummy
+EESS-0172,SH-10127250,Shell,Colonia Cororo-i,San Pedro,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7250,2026-12-17,PYG,dummy
+EESS-0172,SH-10127250,Shell,Colonia Cororo-i,San Pedro,Norte,Super,Shell,Nafta 98 / Shell Super,si,7730,2026-12-17,PYG,dummy
+EESS-0172,SH-10127250,Shell,Colonia Cororo-i,San Pedro,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8740,2026-12-17,PYG,dummy
+EESS-0172,SH-10127250,Shell,Colonia Cororo-i,San Pedro,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0172,SH-10127250,Shell,Colonia Cororo-i,San Pedro,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8420,2026-12-17,PYG,dummy
+EESS-0173,SH-10126949,Shell,Toro Piru,San Pedro,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7290,2026-12-17,PYG,dummy
+EESS-0173,SH-10126949,Shell,Toro Piru,San Pedro,Norte,Super,Shell,Nafta 98 / Shell Super,si,7800,2026-12-17,PYG,dummy
+EESS-0173,SH-10126949,Shell,Toro Piru,San Pedro,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8690,2026-12-17,PYG,dummy
+EESS-0173,SH-10126949,Shell,Toro Piru,San Pedro,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9280,2026-12-17,PYG,dummy
+EESS-0173,SH-10126949,Shell,Toro Piru,San Pedro,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8430,2026-12-17,PYG,dummy
+EESS-0174,SH-10126937,Shell,Santa Rosa del Aguaray,San Pedro,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7130,2026-12-17,PYG,dummy
+EESS-0174,SH-10126937,Shell,Santa Rosa del Aguaray,San Pedro,Norte,Super,Shell,Nafta 98 / Shell Super,si,7750,2026-12-17,PYG,dummy
+EESS-0174,SH-10126937,Shell,Santa Rosa del Aguaray,San Pedro,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8820,2026-12-17,PYG,dummy
+EESS-0174,SH-10126937,Shell,Santa Rosa del Aguaray,San Pedro,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9340,2026-12-17,PYG,dummy
+EESS-0174,SH-10126937,Shell,Santa Rosa del Aguaray,San Pedro,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8270,2026-12-17,PYG,dummy
+EESS-0175,SH-10126938,Shell,San Estanislao,San Pedro,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7130,2026-12-17,PYG,dummy
+EESS-0175,SH-10126938,Shell,San Estanislao,San Pedro,Norte,Super,Shell,Nafta 98 / Shell Super,si,7930,2026-12-17,PYG,dummy
+EESS-0175,SH-10126938,Shell,San Estanislao,San Pedro,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8690,2026-12-17,PYG,dummy
+EESS-0175,SH-10126938,Shell,San Estanislao,San Pedro,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9190,2026-12-17,PYG,dummy
+EESS-0175,SH-10126938,Shell,San Estanislao,San Pedro,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8430,2026-12-17,PYG,dummy
+EESS-0176,SH-10127001,Shell,Santa Rosa del Aguaray,San Pedro,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7240,2026-12-17,PYG,dummy
+EESS-0176,SH-10127001,Shell,Santa Rosa del Aguaray,San Pedro,Norte,Super,Shell,Nafta 98 / Shell Super,si,7860,2026-12-17,PYG,dummy
+EESS-0176,SH-10127001,Shell,Santa Rosa del Aguaray,San Pedro,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8670,2026-12-17,PYG,dummy
+EESS-0176,SH-10127001,Shell,Santa Rosa del Aguaray,San Pedro,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9200,2026-12-17,PYG,dummy
+EESS-0176,SH-10127001,Shell,Santa Rosa del Aguaray,San Pedro,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8520,2026-12-17,PYG,dummy
+EESS-0177,SH-10130605,Shell,Choré,San Pedro,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7150,2026-12-17,PYG,dummy
+EESS-0177,SH-10130605,Shell,Choré,San Pedro,Norte,Super,Shell,Nafta 98 / Shell Super,si,7700,2026-12-17,PYG,dummy
+EESS-0177,SH-10130605,Shell,Choré,San Pedro,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8700,2026-12-17,PYG,dummy
+EESS-0177,SH-10130605,Shell,Choré,San Pedro,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9300,2026-12-17,PYG,dummy
+EESS-0177,SH-10130605,Shell,Choré,San Pedro,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8330,2026-12-17,PYG,dummy
+EESS-0178,SH-10126953,Shell,Choré,San Pedro,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7150,2026-12-17,PYG,dummy
+EESS-0178,SH-10126953,Shell,Choré,San Pedro,Norte,Super,Shell,Nafta 98 / Shell Super,si,7730,2026-12-17,PYG,dummy
+EESS-0178,SH-10126953,Shell,Choré,San Pedro,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8830,2026-12-17,PYG,dummy
+EESS-0178,SH-10126953,Shell,Choré,San Pedro,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9330,2026-12-17,PYG,dummy
+EESS-0178,SH-10126953,Shell,Choré,San Pedro,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8330,2026-12-17,PYG,dummy
+EESS-0179,SH-10130612,Shell,Katueté,Canindeyú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7220,2026-12-17,PYG,dummy
+EESS-0179,SH-10130612,Shell,Katueté,Canindeyú,Este,Super,Shell,Nafta 98 / Shell Super,si,7650,2026-12-17,PYG,dummy
+EESS-0179,SH-10130612,Shell,Katueté,Canindeyú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8710,2026-12-17,PYG,dummy
+EESS-0179,SH-10130612,Shell,Katueté,Canindeyú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0179,SH-10130612,Shell,Katueté,Canindeyú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8270,2026-12-17,PYG,dummy
+EESS-0180,SH-10127179,Shell,Yvypyta Kilometro 25,Canindeyú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7120,2026-12-17,PYG,dummy
+EESS-0180,SH-10127179,Shell,Yvypyta Kilometro 25,Canindeyú,Este,Super,Shell,Nafta 98 / Shell Super,si,7880,2026-12-17,PYG,dummy
+EESS-0180,SH-10127179,Shell,Yvypyta Kilometro 25,Canindeyú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8680,2026-12-17,PYG,dummy
+EESS-0180,SH-10127179,Shell,Yvypyta Kilometro 25,Canindeyú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9290,2026-12-17,PYG,dummy
+EESS-0180,SH-10127179,Shell,Yvypyta Kilometro 25,Canindeyú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8320,2026-12-17,PYG,dummy
+EESS-0181,SH-10127031,Shell,Anahi,Canindeyú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7270,2026-12-17,PYG,dummy
+EESS-0181,SH-10127031,Shell,Anahi,Canindeyú,Este,Super,Shell,Nafta 98 / Shell Super,si,7800,2026-12-17,PYG,dummy
+EESS-0181,SH-10127031,Shell,Anahi,Canindeyú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8750,2026-12-17,PYG,dummy
+EESS-0181,SH-10127031,Shell,Anahi,Canindeyú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0181,SH-10127031,Shell,Anahi,Canindeyú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8390,2026-12-17,PYG,dummy
+EESS-0182,SH-10126956,Shell,Nueva Esperanza,Canindeyú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7300,2026-12-17,PYG,dummy
+EESS-0182,SH-10126956,Shell,Nueva Esperanza,Canindeyú,Este,Super,Shell,Nafta 98 / Shell Super,si,7650,2026-12-17,PYG,dummy
+EESS-0182,SH-10126956,Shell,Nueva Esperanza,Canindeyú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8570,2026-12-17,PYG,dummy
+EESS-0182,SH-10126956,Shell,Nueva Esperanza,Canindeyú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9170,2026-12-17,PYG,dummy
+EESS-0182,SH-10126956,Shell,Nueva Esperanza,Canindeyú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8470,2026-12-17,PYG,dummy
+EESS-0183,SH-10130617,Shell,Curuguaty,Canindeyú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7120,2026-12-17,PYG,dummy
+EESS-0183,SH-10130617,Shell,Curuguaty,Canindeyú,Este,Super,Shell,Nafta 98 / Shell Super,si,7740,2026-12-17,PYG,dummy
+EESS-0183,SH-10130617,Shell,Curuguaty,Canindeyú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8760,2026-12-17,PYG,dummy
+EESS-0183,SH-10130617,Shell,Curuguaty,Canindeyú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9200,2026-12-17,PYG,dummy
+EESS-0183,SH-10130617,Shell,Curuguaty,Canindeyú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8420,2026-12-17,PYG,dummy
+EESS-0184,SH-10126940,Shell,Saltos del Guairá,Canindeyú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7210,2026-12-17,PYG,dummy
+EESS-0184,SH-10126940,Shell,Saltos del Guairá,Canindeyú,Este,Super,Shell,Nafta 98 / Shell Super,si,7760,2026-12-17,PYG,dummy
+EESS-0184,SH-10126940,Shell,Saltos del Guairá,Canindeyú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8680,2026-12-17,PYG,dummy
+EESS-0184,SH-10126940,Shell,Saltos del Guairá,Canindeyú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0184,SH-10126940,Shell,Saltos del Guairá,Canindeyú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8420,2026-12-17,PYG,dummy
+EESS-0185,SH-10126898,Shell,Saltos del Guairá,Canindeyú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7150,2026-12-17,PYG,dummy
+EESS-0185,SH-10126898,Shell,Saltos del Guairá,Canindeyú,Este,Super,Shell,Nafta 98 / Shell Super,si,7760,2026-12-17,PYG,dummy
+EESS-0185,SH-10126898,Shell,Saltos del Guairá,Canindeyú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8770,2026-12-17,PYG,dummy
+EESS-0185,SH-10126898,Shell,Saltos del Guairá,Canindeyú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9140,2026-12-17,PYG,dummy
+EESS-0185,SH-10126898,Shell,Saltos del Guairá,Canindeyú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8330,2026-12-17,PYG,dummy
+EESS-0186,SH-10127211,Shell,Saltos del Guairá,Canindeyú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7120,2026-12-17,PYG,dummy
+EESS-0186,SH-10127211,Shell,Saltos del Guairá,Canindeyú,Este,Super,Shell,Nafta 98 / Shell Super,si,7680,2026-12-17,PYG,dummy
+EESS-0186,SH-10127211,Shell,Saltos del Guairá,Canindeyú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8780,2026-12-17,PYG,dummy
+EESS-0186,SH-10127211,Shell,Saltos del Guairá,Canindeyú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9080,2026-12-17,PYG,dummy
+EESS-0186,SH-10127211,Shell,Saltos del Guairá,Canindeyú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8480,2026-12-17,PYG,dummy
+EESS-0187,SH-10127244,Shell,Saltos del Guairá,Canindeyú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7220,2026-12-17,PYG,dummy
+EESS-0187,SH-10127244,Shell,Saltos del Guairá,Canindeyú,Este,Super,Shell,Nafta 98 / Shell Super,si,7950,2026-12-17,PYG,dummy
+EESS-0187,SH-10127244,Shell,Saltos del Guairá,Canindeyú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8790,2026-12-17,PYG,dummy
+EESS-0187,SH-10127244,Shell,Saltos del Guairá,Canindeyú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0187,SH-10127244,Shell,Saltos del Guairá,Canindeyú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8310,2026-12-17,PYG,dummy
+EESS-0188,SH-10126994,Shell,La Paloma Del Espíritu Santo,Canindeyú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7110,2026-12-17,PYG,dummy
+EESS-0188,SH-10126994,Shell,La Paloma Del Espíritu Santo,Canindeyú,Este,Super,Shell,Nafta 98 / Shell Super,si,7880,2026-12-17,PYG,dummy
+EESS-0188,SH-10126994,Shell,La Paloma Del Espíritu Santo,Canindeyú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8700,2026-12-17,PYG,dummy
+EESS-0188,SH-10126994,Shell,La Paloma Del Espíritu Santo,Canindeyú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9230,2026-12-17,PYG,dummy
+EESS-0188,SH-10126994,Shell,La Paloma Del Espíritu Santo,Canindeyú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8490,2026-12-17,PYG,dummy
+EESS-0189,SH-10126919,Shell,Saltos del Guairá,Canindeyú,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7210,2026-12-17,PYG,dummy
+EESS-0189,SH-10126919,Shell,Saltos del Guairá,Canindeyú,Este,Super,Shell,Nafta 98 / Shell Super,si,7840,2026-12-17,PYG,dummy
+EESS-0189,SH-10126919,Shell,Saltos del Guairá,Canindeyú,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8640,2026-12-17,PYG,dummy
+EESS-0189,SH-10126919,Shell,Saltos del Guairá,Canindeyú,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0189,SH-10126919,Shell,Saltos del Guairá,Canindeyú,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8510,2026-12-17,PYG,dummy
+EESS-0190,GP-oTYAKdKSEE,Shell,Pozo Colorado,Presidente Hayes,Chaco,Regular,Shell,Nafta 95 / Shell Regular,si,7110,2026-12-17,PYG,dummy
+EESS-0190,GP-oTYAKdKSEE,Shell,Pozo Colorado,Presidente Hayes,Chaco,Super,Shell,Nafta 98 / Shell Super,si,7740,2026-12-17,PYG,dummy
+EESS-0190,GP-oTYAKdKSEE,Shell,Pozo Colorado,Presidente Hayes,Chaco,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8620,2026-12-17,PYG,dummy
+EESS-0190,GP-oTYAKdKSEE,Shell,Pozo Colorado,Presidente Hayes,Chaco,Evolux,Shell Evolux,Shell Evolux Diesel,si,9140,2026-12-17,PYG,dummy
+EESS-0190,GP-oTYAKdKSEE,Shell,Pozo Colorado,Presidente Hayes,Chaco,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8250,2026-12-17,PYG,dummy
+EESS-0191,GP-WatSBa2R8A,Shell,Cororo'i,Presidente Hayes,Chaco,Regular,Shell,Nafta 95 / Shell Regular,si,7270,2026-12-17,PYG,dummy
+EESS-0191,GP-WatSBa2R8A,Shell,Cororo'i,Presidente Hayes,Chaco,Super,Shell,Nafta 98 / Shell Super,si,7820,2026-12-17,PYG,dummy
+EESS-0191,GP-WatSBa2R8A,Shell,Cororo'i,Presidente Hayes,Chaco,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8590,2026-12-17,PYG,dummy
+EESS-0191,GP-WatSBa2R8A,Shell,Cororo'i,Presidente Hayes,Chaco,Evolux,Shell Evolux,Shell Evolux Diesel,si,9060,2026-12-17,PYG,dummy
+EESS-0191,GP-WatSBa2R8A,Shell,Cororo'i,Presidente Hayes,Chaco,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8420,2026-12-17,PYG,dummy
+EESS-0192,SH-10126912,Shell,Concepción,Concepción,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7140,2026-12-17,PYG,dummy
+EESS-0192,SH-10126912,Shell,Concepción,Concepción,Norte,Super,Shell,Nafta 98 / Shell Super,si,7870,2026-12-17,PYG,dummy
+EESS-0192,SH-10126912,Shell,Concepción,Concepción,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8850,2026-12-17,PYG,dummy
+EESS-0192,SH-10126912,Shell,Concepción,Concepción,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9320,2026-12-17,PYG,dummy
+EESS-0192,SH-10126912,Shell,Concepción,Concepción,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8490,2026-12-17,PYG,dummy
+EESS-0193,SH-10127210,Shell,Belen,Concepción,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7200,2026-12-17,PYG,dummy
+EESS-0193,SH-10127210,Shell,Belen,Concepción,Norte,Super,Shell,Nafta 98 / Shell Super,si,7680,2026-12-17,PYG,dummy
+EESS-0193,SH-10127210,Shell,Belen,Concepción,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8820,2026-12-17,PYG,dummy
+EESS-0193,SH-10127210,Shell,Belen,Concepción,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9140,2026-12-17,PYG,dummy
+EESS-0193,SH-10127210,Shell,Belen,Concepción,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8400,2026-12-17,PYG,dummy
+EESS-0194,SH-10126964,Shell,Horqueta,Concepción,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7200,2026-12-17,PYG,dummy
+EESS-0194,SH-10126964,Shell,Horqueta,Concepción,Norte,Super,Shell,Nafta 98 / Shell Super,si,7790,2026-12-17,PYG,dummy
+EESS-0194,SH-10126964,Shell,Horqueta,Concepción,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8650,2026-12-17,PYG,dummy
+EESS-0194,SH-10126964,Shell,Horqueta,Concepción,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9060,2026-12-17,PYG,dummy
+EESS-0194,SH-10126964,Shell,Horqueta,Concepción,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8330,2026-12-17,PYG,dummy
+EESS-0195,SH-10126978,Shell,Concepción,Concepción,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7350,2026-12-17,PYG,dummy
+EESS-0195,SH-10126978,Shell,Concepción,Concepción,Norte,Super,Shell,Nafta 98 / Shell Super,si,7920,2026-12-17,PYG,dummy
+EESS-0195,SH-10126978,Shell,Concepción,Concepción,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8700,2026-12-17,PYG,dummy
+EESS-0195,SH-10126978,Shell,Concepción,Concepción,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9070,2026-12-17,PYG,dummy
+EESS-0195,SH-10126978,Shell,Concepción,Concepción,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8370,2026-12-17,PYG,dummy
+EESS-0196,GP-EvRGXrGVQY,Shell,Concepción,Concepción,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7200,2026-12-17,PYG,dummy
+EESS-0196,GP-EvRGXrGVQY,Shell,Concepción,Concepción,Norte,Super,Shell,Nafta 98 / Shell Super,si,7670,2026-12-17,PYG,dummy
+EESS-0196,GP-EvRGXrGVQY,Shell,Concepción,Concepción,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8730,2026-12-17,PYG,dummy
+EESS-0196,GP-EvRGXrGVQY,Shell,Concepción,Concepción,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0196,GP-EvRGXrGVQY,Shell,Concepción,Concepción,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8260,2026-12-17,PYG,dummy
+EESS-0197,SH-10130600,Shell,Horqueta,Concepción,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7090,2026-12-17,PYG,dummy
+EESS-0197,SH-10130600,Shell,Horqueta,Concepción,Norte,Super,Shell,Nafta 98 / Shell Super,si,7690,2026-12-17,PYG,dummy
+EESS-0197,SH-10130600,Shell,Horqueta,Concepción,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8800,2026-12-17,PYG,dummy
+EESS-0197,SH-10130600,Shell,Horqueta,Concepción,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9140,2026-12-17,PYG,dummy
+EESS-0197,SH-10130600,Shell,Horqueta,Concepción,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8270,2026-12-17,PYG,dummy
+EESS-0198,SH-10130651,Shell,Horqueta,Concepción,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7120,2026-12-17,PYG,dummy
+EESS-0198,SH-10130651,Shell,Horqueta,Concepción,Norte,Super,Shell,Nafta 98 / Shell Super,si,7680,2026-12-17,PYG,dummy
+EESS-0198,SH-10130651,Shell,Horqueta,Concepción,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8720,2026-12-17,PYG,dummy
+EESS-0198,SH-10130651,Shell,Horqueta,Concepción,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0198,SH-10130651,Shell,Horqueta,Concepción,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8440,2026-12-17,PYG,dummy
+EESS-0199,SH-10126965,Shell,Azotey,Concepción,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7240,2026-12-17,PYG,dummy
+EESS-0199,SH-10126965,Shell,Azotey,Concepción,Norte,Super,Shell,Nafta 98 / Shell Super,si,7900,2026-12-17,PYG,dummy
+EESS-0199,SH-10126965,Shell,Azotey,Concepción,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8740,2026-12-17,PYG,dummy
+EESS-0199,SH-10126965,Shell,Azotey,Concepción,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9210,2026-12-17,PYG,dummy
+EESS-0199,SH-10126965,Shell,Azotey,Concepción,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8370,2026-12-17,PYG,dummy
+EESS-0200,GP-tF91oYnt1c,Shell,Yby Yaú,Concepción,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7190,2026-12-17,PYG,dummy
+EESS-0200,GP-tF91oYnt1c,Shell,Yby Yaú,Concepción,Norte,Super,Shell,Nafta 98 / Shell Super,si,7940,2026-12-17,PYG,dummy
+EESS-0200,GP-tF91oYnt1c,Shell,Yby Yaú,Concepción,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8690,2026-12-17,PYG,dummy
+EESS-0200,GP-tF91oYnt1c,Shell,Yby Yaú,Concepción,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9230,2026-12-17,PYG,dummy
+EESS-0200,GP-tF91oYnt1c,Shell,Yby Yaú,Concepción,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8380,2026-12-17,PYG,dummy
+EESS-0201,SH-10127216,Shell,Capitán Bado,Amambay,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7140,2026-12-17,PYG,dummy
+EESS-0201,SH-10127216,Shell,Capitán Bado,Amambay,Este,Super,Shell,Nafta 98 / Shell Super,si,7830,2026-12-17,PYG,dummy
+EESS-0201,SH-10127216,Shell,Capitán Bado,Amambay,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8740,2026-12-17,PYG,dummy
+EESS-0201,SH-10127216,Shell,Capitán Bado,Amambay,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9350,2026-12-17,PYG,dummy
+EESS-0201,SH-10127216,Shell,Capitán Bado,Amambay,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8480,2026-12-17,PYG,dummy
+EESS-0202,SH-10126922,Shell,Mariscal José Félix Estigarribia,Boquerón,Chaco,Regular,Shell,Nafta 95 / Shell Regular,si,7080,2026-12-17,PYG,dummy
+EESS-0202,SH-10126922,Shell,Mariscal José Félix Estigarribia,Boquerón,Chaco,Super,Shell,Nafta 98 / Shell Super,si,7950,2026-12-17,PYG,dummy
+EESS-0202,SH-10126922,Shell,Mariscal José Félix Estigarribia,Boquerón,Chaco,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8790,2026-12-17,PYG,dummy
+EESS-0202,SH-10126922,Shell,Mariscal José Félix Estigarribia,Boquerón,Chaco,Evolux,Shell Evolux,Shell Evolux Diesel,si,9110,2026-12-17,PYG,dummy
+EESS-0202,SH-10126922,Shell,Mariscal José Félix Estigarribia,Boquerón,Chaco,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8330,2026-12-17,PYG,dummy
+EESS-0203,GP-w0oSmSUF6g,Shell Bahía,Kleefeld,Boquerón,Chaco,Regular,Shell,Nafta 95 / Shell Regular,si,7260,2026-12-17,PYG,dummy
+EESS-0203,GP-w0oSmSUF6g,Shell Bahía,Kleefeld,Boquerón,Chaco,Super,Shell,Nafta 98 / Shell Super,si,7670,2026-12-17,PYG,dummy
+EESS-0203,GP-w0oSmSUF6g,Shell Bahía,Kleefeld,Boquerón,Chaco,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8600,2026-12-17,PYG,dummy
+EESS-0203,GP-w0oSmSUF6g,Shell Bahía,Kleefeld,Boquerón,Chaco,Evolux,Shell Evolux,Shell Evolux Diesel,si,9220,2026-12-17,PYG,dummy
+EESS-0203,GP-w0oSmSUF6g,Shell Bahía,Kleefeld,Boquerón,Chaco,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8270,2026-12-17,PYG,dummy
+EESS-0204,GP-D7L55iy41k,Shell,San Lázaro,Concepción,Norte,Regular,Shell,Nafta 95 / Shell Regular,si,7100,2026-12-17,PYG,dummy
+EESS-0204,GP-D7L55iy41k,Shell,San Lázaro,Concepción,Norte,Super,Shell,Nafta 98 / Shell Super,si,7650,2026-12-17,PYG,dummy
+EESS-0204,GP-D7L55iy41k,Shell,San Lázaro,Concepción,Norte,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8680,2026-12-17,PYG,dummy
+EESS-0204,GP-D7L55iy41k,Shell,San Lázaro,Concepción,Norte,Evolux,Shell Evolux,Shell Evolux Diesel,si,9240,2026-12-17,PYG,dummy
+EESS-0204,GP-D7L55iy41k,Shell,San Lázaro,Concepción,Norte,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8400,2026-12-17,PYG,dummy
+EESS-0205,SH-10127280,Shell,Pedro Juan Caballero,Amambay,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7140,2026-12-17,PYG,dummy
+EESS-0205,SH-10127280,Shell,Pedro Juan Caballero,Amambay,Este,Super,Shell,Nafta 98 / Shell Super,si,7660,2026-12-17,PYG,dummy
+EESS-0205,SH-10127280,Shell,Pedro Juan Caballero,Amambay,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8620,2026-12-17,PYG,dummy
+EESS-0205,SH-10127280,Shell,Pedro Juan Caballero,Amambay,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9140,2026-12-17,PYG,dummy
+EESS-0205,SH-10127280,Shell,Pedro Juan Caballero,Amambay,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8470,2026-12-17,PYG,dummy
+EESS-0206,SH-10126916,Shell,Pedro Juan Caballero,Amambay,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7320,2026-12-17,PYG,dummy
+EESS-0206,SH-10126916,Shell,Pedro Juan Caballero,Amambay,Este,Super,Shell,Nafta 98 / Shell Super,si,7790,2026-12-17,PYG,dummy
+EESS-0206,SH-10126916,Shell,Pedro Juan Caballero,Amambay,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8570,2026-12-17,PYG,dummy
+EESS-0206,SH-10126916,Shell,Pedro Juan Caballero,Amambay,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0206,SH-10126916,Shell,Pedro Juan Caballero,Amambay,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8540,2026-12-17,PYG,dummy
+EESS-0207,SH-10126941,Shell,Pedro Juan Caballero,Amambay,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7130,2026-12-17,PYG,dummy
+EESS-0207,SH-10126941,Shell,Pedro Juan Caballero,Amambay,Este,Super,Shell,Nafta 98 / Shell Super,si,7900,2026-12-17,PYG,dummy
+EESS-0207,SH-10126941,Shell,Pedro Juan Caballero,Amambay,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8800,2026-12-17,PYG,dummy
+EESS-0207,SH-10126941,Shell,Pedro Juan Caballero,Amambay,Este,Evolux,Shell Evolux,Shell Evolux Diesel,no,,2026-12-17,PYG,dummy
+EESS-0207,SH-10126941,Shell,Pedro Juan Caballero,Amambay,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8460,2026-12-17,PYG,dummy
+EESS-0208,SH-10127201,Shell,Pedro Juan Caballero,Amambay,Este,Regular,Shell,Nafta 95 / Shell Regular,si,7300,2026-12-17,PYG,dummy
+EESS-0208,SH-10127201,Shell,Pedro Juan Caballero,Amambay,Este,Super,Shell,Nafta 98 / Shell Super,si,7940,2026-12-17,PYG,dummy
+EESS-0208,SH-10127201,Shell,Pedro Juan Caballero,Amambay,Este,V-Power Nafta,Shell V-Power,Shell V-Power Nafta,si,8610,2026-12-17,PYG,dummy
+EESS-0208,SH-10127201,Shell,Pedro Juan Caballero,Amambay,Este,Evolux,Shell Evolux,Shell Evolux Diesel,si,9220,2026-12-17,PYG,dummy
+EESS-0208,SH-10127201,Shell,Pedro Juan Caballero,Amambay,Este,V-Power Diesel,Shell V-Power,Shell V-Power Diesel,si,8320,2026-12-17,PYG,dummy

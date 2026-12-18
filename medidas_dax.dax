@@ -1,0 +1,194 @@
+// ============================================================================
+// MEDIDAS DAX — Reportes Shell Paraguay
+// ----------------------------------------------------------------------------
+// Tablas esperadas (importar los CSV completados):
+// Estaciones        = estaciones_shell_paraguay_completado.csv  (208 filas)
+// Productos         = productos_equivalencia.csv               (5 filas)
+// EstacionProducto  = estacion_producto.csv                    (1040 filas)
+//
+// Relaciones:
+// Estaciones[id_eess]              1 -> *  EstacionProducto[id_eess]
+// Productos[id_producto_estándar]  1 -> *  EstacionProducto[id_producto_estándar]
+//
+// Preparación previa (Power Query):
+// - google_rating y precio_pyg -> tipo Decimal Number.
+// - clave_ine -> tipo Texto (ceros a la izquierda).
+// - latitud / longitud -> Categoría de datos Latitud / Longitud.
+// - Ocultar en EstacionProducto: codigo, emblema_estacion, ciudad,
+// departamento, zona, emblema_producto, nombre_comercial (usan la dim).
+//
+// AVISO: precio y disponibilidad son DUMMY. El score es relativo a estas 208
+// estaciones. La cobertura geográfica de 5 km (0,8%) se calculó fuera de DAX
+// con una grilla, por lo que no se reproduce aquí.
+//
+// Peso del score: Precio 40% | Rating 35% | Cobertura de productos 25%.
+// ============================================================================
+
+
+// ---------- 1. Medidas base ------------------------------------------------
+
+Estaciones Total =
+DISTINCTCOUNT ( Estaciones[id_eess] )
+
+Filas Puente =
+COUNTROWS ( EstacionProducto )
+
+Productos Disponibles =
+CALCULATE (
+    COUNTROWS ( EstacionProducto ),
+    EstacionProducto[disponible] = "si"
+)
+
+Total Productos Catálogo =
+COUNTROWS ( ALL ( Productos ) )
+
+Precio Regular =
+CALCULATE (
+    AVERAGE ( EstacionProducto[precio_pyg] ),
+    EstacionProducto[id_producto_estándar] = "Regular",
+    EstacionProducto[disponible] = "si"
+)
+
+Rating Promedio Nacional =
+CALCULATE ( AVERAGE ( Estaciones[google_rating] ), ALL ( Estaciones ) )
+
+Rating Estación =
+VAR _rating = SELECTEDVALUE ( Estaciones[google_rating] )
+RETURN
+    IF ( ISBLANK ( _rating ), [Rating Promedio Nacional], _rating )
+
+
+// ---------- 2. Componentes del score -------------------------------------
+
+Precio Regular Mín Global =
+MINX (
+    ALL ( Estaciones ),
+    CALCULATE (
+        AVERAGE ( EstacionProducto[precio_pyg] ),
+        EstacionProducto[id_producto_estándar] = "Regular",
+        EstacionProducto[disponible] = "si"
+    )
+)
+
+Precio Regular Máx Global =
+MAXX (
+    ALL ( Estaciones ),
+    CALCULATE (
+        AVERAGE ( EstacionProducto[precio_pyg] ),
+        EstacionProducto[id_producto_estándar] = "Regular",
+        EstacionProducto[disponible] = "si"
+    )
+)
+
+Score Precio =
+VAR _min = [Precio Regular Mín Global]
+VAR _max = [Precio Regular Máx Global]
+VAR _precio = [Precio Regular]
+RETURN
+    IF (
+        ISBLANK ( _precio ) || _max = _min,
+        100,
+        MAX ( 0, MIN ( 100, DIVIDE ( _max - _precio, _max - _min ) * 100 ) )
+    )
+
+Score Rating =
+DIVIDE ( [Rating Estación], 5 ) * 100
+
+Score Cobertura =
+DIVIDE ( [Productos Disponibles], [Total Productos Catálogo] ) * 100
+
+Score Total =
+VAR _sp = [Score Precio]
+VAR _sr = [Score Rating]
+VAR _sc = [Score Cobertura]
+RETURN
+    IF (
+        ISBLANK ( _sp ) || ISBLANK ( _sr ),
+        BLANK (),
+        ROUND ( 0.40 * _sp + 0.35 * _sr + 0.25 * _sc, 2 )
+    )
+
+Puesto =
+RANKX ( ALL ( Estaciones ), [Score Total],, DESC, DENSE )
+
+
+// ---------- 3. Reporte: mejores estaciones --------------------------------
+// Visual: tabla con Estaciones[id_eess], nombre, ciudad, departamento, zona,
+// emblema, estado + estas medidas. Ordenar por [Puesto] ascendente.
+// --------------------------------------------------------------------------
+
+Mejor Estación =
+VAR _top = TOPN ( 1, ALL ( Estaciones ), [Score Total], DESC )
+RETURN CONCATENATEX ( _top, Estaciones[id_eess], ", " )
+
+
+// ---------- 4. Reporte: por producto --------------------------------------
+// Visual: tabla con Productos[id_producto_estándar], emblema, nombre_comercial
+// + estas medidas (el contexto de producto viene de la dimensión Productos).
+// --------------------------------------------------------------------------
+
+Estaciones con Producto =
+CALCULATE (
+    DISTINCTCOUNT ( EstacionProducto[id_eess] ),
+    EstacionProducto[disponible] = "si"
+)
+
+Cobertura Producto % =
+DIVIDE ( [Estaciones con Producto], [Estaciones Total] )
+
+Precio Producto =
+CALCULATE (
+    AVERAGE ( EstacionProducto[precio_pyg] ),
+    EstacionProducto[disponible] = "si"
+)
+
+Precio Mín Producto =
+CALCULATE ( MIN ( EstacionProducto[precio_pyg] ), EstacionProducto[disponible] = "si" )
+
+Precio Promedio Producto =
+CALCULATE ( AVERAGE ( EstacionProducto[precio_pyg] ), EstacionProducto[disponible] = "si" )
+
+Precio Máx Producto =
+CALCULATE ( MAX ( EstacionProducto[precio_pyg] ), EstacionProducto[disponible] = "si" )
+
+Mejor Estación por Precio =
+VAR _top = TOPN ( 1, ALL ( Estaciones ), [Precio Producto], ASC )
+RETURN CONCATENATEX ( _top, Estaciones[id_eess], ", " )
+
+
+// ---------- 5. Reportes: por departamento / zona / emblema ----------------
+// Usar el grupo correspondiente en la tabla (Estaciones[departamento],
+// Estaciones[zona] o Estaciones[emblema]) + estas medidas. Funcionan igual
+// para los tres porque agrupan por lo que haya en el visual.
+// --------------------------------------------------------------------------
+
+Score Promedio =
+AVERAGEX ( VALUES ( Estaciones[id_eess] ), [Score Total] )
+
+Precio Promedio Estaciones =
+AVERAGEX ( VALUES ( Estaciones[id_eess] ), [Precio Regular] )
+
+Rating Promedio =
+AVERAGEX ( VALUES ( Estaciones[id_eess] ), [Rating Estación] )
+
+Cobertura Promedio =
+AVERAGEX ( VALUES ( Estaciones[id_eess] ), [Productos Disponibles] )
+
+Mejor Estación del Grupo =
+VAR _top = TOPN ( 1, VALUES ( Estaciones ), [Score Total], DESC )
+RETURN CONCATENATEX ( _top, Estaciones[id_eess], ", " )
+
+
+// ---------- 6. Medidas opcionales de control -----------------------------
+
+Filas Dummy =
+CALCULATE ( COUNTROWS ( EstacionProducto ), EstacionProducto[fuente] = "dummy" )
+
+Estaciones con Rating Real =
+CALCULATE (
+    DISTINCTCOUNT ( Estaciones[id_eess] ),
+    FILTER ( Estaciones, NOT ISBLANK ( Estaciones[google_rating] ) )
+)
+
+Estaciones con Rating Estimado =
+[Estaciones Total] - [Estaciones con Rating Real]

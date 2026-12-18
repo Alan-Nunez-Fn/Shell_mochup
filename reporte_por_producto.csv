@@ -1,0 +1,6 @@
+﻿id_producto_estándar,emblema,nombre_comercial,estaciones_con_producto,cobertura_pct,precio_min_pyg,precio_promedio_pyg,precio_max_pyg,mejor_estacion,mejor_estacion_nombre,mejor_precio_pyg
+Regular,Shell,Nafta 95 / Shell Regular,208,100.0,7050,7203,7350,EESS-0049,GP-eylViWi2N4,7050
+Super,Shell,Nafta 98 / Shell Super,207,99.5,7650,7802,7950,EESS-0031,SH-10127295,7650
+V-Power Nafta,Shell V-Power,Shell V-Power Nafta,207,99.5,8550,8699,8850,EESS-0001,SH-10127236,8550
+Evolux,Shell Evolux,Shell Evolux Diesel,127,61.1,9050,9213,9350,EESS-0003,SH-10126917,9050
+V-Power Diesel,Shell V-Power,Shell V-Power Diesel,207,99.5,8250,8392,8550,EESS-0006,SH-10126967,8250

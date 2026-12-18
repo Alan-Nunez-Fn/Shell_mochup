@@ -10,7 +10,7 @@ Cada componente se normaliza a 0-100:
 IMPORTANTE: los precios son DUMMY (generar_dummy.py), por lo que los informes
 son una demostracion del metodo, no un resultado de mercado real.
 
-Uso: python generar_reportes.py
+Uso: python scripts/generar_reportes.py
 """
 
 from __future__ import annotations
@@ -19,9 +19,14 @@ import csv
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-EST = BASE / "estaciones_shell_paraguay_completado.csv"
-PROD = BASE / "productos_equivalencia.csv"
-PUENTE = BASE / "estacion_producto.csv"
+ROOT = BASE.parent
+DATA_DIR = ROOT / "csv"
+DOCS_DIR = ROOT / "docs"
+EST = DATA_DIR / "estaciones_shell_paraguay_completado.csv"
+PROD = DATA_DIR / "productos_equivalencia.csv"
+PUENTE = DATA_DIR / "estacion_producto.csv"
+DATA_DIR.mkdir(parents=True, exist_ok=True)
+DOCS_DIR.mkdir(parents=True, exist_ok=True)
 
 PESO_PRECIO = 0.40
 PESO_RATING = 0.35
@@ -126,7 +131,7 @@ def main() -> None:
         "productos_disponibles", "precio_regular_pyg", "precio_promedio_pyg", "rating", "rating_estimado",
         "score_precio", "score_rating", "score_cobertura", "score_total",
     ]
-    escribir(BASE / "reporte_mejores_estaciones.csv", campos_detalle, detalle)
+    escribir(DATA_DIR / "reporte_mejores_estaciones.csv", campos_detalle, detalle)
 
     # Informe por producto.
     por_producto = []
@@ -148,7 +153,7 @@ def main() -> None:
             "mejor_estacion_nombre": mejor["codigo"] if mejor else "",
             "mejor_precio_pyg": round(float(mejor["precio_pyg"])) if mejor else "",
         })
-    escribir(BASE / "reporte_por_producto.csv", list(por_producto[0].keys()), por_producto)
+    escribir(DATA_DIR / "reporte_por_producto.csv", list(por_producto[0].keys()), por_producto)
 
     # Informes por departamento, zona y emblema.
     def agrupar(campo, ruta):
@@ -172,9 +177,9 @@ def main() -> None:
         escribir(ruta, list(filas[0].keys()), filas)
         return filas
 
-    depts = agrupar("departamento", BASE / "reporte_por_departamento.csv")
-    zonas = agrupar("zona", BASE / "reporte_por_zona.csv")
-    emblemas = agrupar("emblema", BASE / "reporte_por_emblema.csv")
+    depts = agrupar("departamento", DATA_DIR / "reporte_por_departamento.csv")
+    zonas = agrupar("zona", DATA_DIR / "reporte_por_zona.csv")
+    emblemas = agrupar("emblema", DATA_DIR / "reporte_por_emblema.csv")
 
     # Resumen en Markdown.
     lineas = [
@@ -210,7 +215,7 @@ def main() -> None:
     lineas += ["", "## Top 5 zonas", "", "| Zona | Estaciones | Score promedio |", "|---|---:|---:|"]
     for r in zonas[:5]:
         lineas.append(f"| {r['zona']} | {r['estaciones']} | {r['score_promedio']} |")
-    (BASE / "reporte_resumen.md").write_text("\n".join(lineas) + "\n", encoding="utf-8")
+    (DOCS_DIR / "reporte_resumen.md").write_text("\n".join(lineas) + "\n", encoding="utf-8")
 
     print(f"OK: {len(detalle)} estaciones ordenadas -> reporte_mejores_estaciones.csv")
     print(f"OK: {len(por_producto)} productos -> reporte_por_producto.csv")

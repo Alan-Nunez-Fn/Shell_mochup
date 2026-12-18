@@ -1,6 +1,7 @@
 # Binarios de Power BI
 *.pbix
 !shell dashboard.pbix
+modelo/obsoletos/
 
 # Duplicados con el nombre de tabla antiguo (no se usan)
 medidas_dax_tus_tablas.dax

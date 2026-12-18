@@ -16,8 +16,7 @@ Valores simulados (documentados para que BIX sepa que no son reales):
   tms_responsable, disponibilidad de diesel / nafta_95 / nafta_98
   y google_fuel_options_json.
 
-Uso:
-  python generar_datos.py [csv_entrada] [geojson]
+Uso: python scripts/generar_datos.py [csv_entrada] [geojson]
 """
 
 from __future__ import annotations
@@ -34,12 +33,14 @@ from shapely.geometry import Point, shape
 from shapely.strtree import STRtree
 
 BASE = Path(__file__).resolve().parent
-CSV_IN = Path(sys.argv[1]) if len(sys.argv) > 1 else BASE / "estaciones_shell_paraguay.csv"
+DATA_DIR = BASE.parent / "csv"
+CSV_IN = Path(sys.argv[1]) if len(sys.argv) > 1 else DATA_DIR / "estaciones_shell_paraguay.csv"
 GEOJSON = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(
     r"C:\Users\alan-\Downloads\DISTRITOS_PY_CNPV2022.geojson"
 )
-CSV_OUT = BASE / "estaciones_shell_paraguay_completado.csv"
-PROD_OUT = BASE / "productos_equivalencia.csv"
+CSV_OUT = DATA_DIR / "estaciones_shell_paraguay_completado.csv"
+PROD_OUT = DATA_DIR / "productos_equivalencia.csv"
+DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 # Correccion ortografica de nombres oficiales del INE (solo tildes, sin cambio de nombre).
 DEPT_ACENTOS = {

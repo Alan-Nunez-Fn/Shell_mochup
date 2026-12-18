@@ -2,7 +2,7 @@
 """Genera un UNICO archivo index.html con el mapa y los datos embebidos.
 
 No es necesario para usar el mapa: solo sirve para regenerarlo si cambian los CSV.
-Uso: python generar_mapa.py
+Uso: python scripts/generar_mapa.py
 """
 
 from __future__ import annotations
@@ -14,10 +14,14 @@ from pathlib import Path
 import numpy as np
 
 BASE = Path(__file__).resolve().parent
-EST = BASE / "estaciones_shell_paraguay_completado.csv"
-REP = BASE / "reporte_mejores_estaciones.csv"
-PUENTE = BASE / "estacion_producto.csv"
-OUT = BASE / "index.html"
+ROOT = BASE.parent
+DATA_DIR = ROOT / "csv"
+WEB_DIR = ROOT / "web"
+EST = DATA_DIR / "estaciones_shell_paraguay_completado.csv"
+REP = DATA_DIR / "reporte_mejores_estaciones.csv"
+PUENTE = DATA_DIR / "estacion_producto.csv"
+OUT = WEB_DIR / "index.html"
+WEB_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def leer(ruta):

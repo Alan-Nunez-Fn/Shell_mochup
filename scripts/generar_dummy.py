@@ -5,7 +5,7 @@ Los precios y la disponibilidad NO son reales: se generan de forma
 determinista (semilla fija) para poder probar los informes. Las estaciones
 y los productos si vienen de los archivos reales/del INE.
 
-Uso: python generar_dummy.py
+Uso: python scripts/generar_dummy.py
 """
 
 from __future__ import annotations
@@ -15,9 +15,10 @@ import random
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-EST = BASE / "estaciones_shell_paraguay_completado.csv"
-PROD = BASE / "productos_equivalencia.csv"
-OUT = BASE / "estacion_producto.csv"
+DATA_DIR = BASE.parent / "csv"
+EST = DATA_DIR / "estaciones_shell_paraguay_completado.csv"
+PROD = DATA_DIR / "productos_equivalencia.csv"
+OUT = DATA_DIR / "estacion_producto.csv"
 
 FECHA = "2026-12-17"
 MONEDA = "PYG"
